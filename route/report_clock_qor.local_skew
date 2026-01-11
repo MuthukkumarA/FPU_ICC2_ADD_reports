@@ -1,0 +1,106 @@
+ Info: Initializing timer in CLOCK_SYN_REPORT_MODE
+Information: The value of option cts.compile.enable_cell_relocation has been overridden to "leaf_only" to support latency-driven placement. (CTS-973)
+Warning: time.si_enable_analysis is on, it could increase the runtime and memory usage. 
+****************************************
+Report : clock qor
+        -type local_skew
+        -nosplit
+Design : fpu_add
+Version: T-2022.03-SP4
+Date   : Fri Aug  8 18:31:24 2025
+****************************************
+
+Attributes
+===========
+M Master Clock
+G Generated Clock
+& Internal Generated Clock
+U User Defined Skew Group
+D Default Skew Group
+* Generated Clock Balanced Separately
+
+====================================================
+==== Local Skew Reporting for Corner ss0p6v125c ====
+====================================================
+
+====================================== Summary Table for Corner ss0p6v125c =======================================
+Clock /                               Attrs     Sinks    Global       Max    Local Skew   Max Setup    Max Hold
+Skew Group                                                 Skew   Latency    Pair Count  Local Skew  Local Skew
+------------------------------------------------------------------------------------------------------------------
+### Mode: func_mode, Scenario: func_mode::ss0p6v125c
+rclk                                    M,D      1572      0.23      0.27        105550        0.18          --
+------------------------------------------------------------------------------------------------------------------
+All Clocks                                       1572      0.23      0.27                      0.18          --
+
+
+  r = latency reported is for a rising edge triggered event at the sink
+  f = latency reported is for a falling edge triggered event at the sink
+
+
+Showing 5 largest and 5 smallest datapoints per clock / skew group (L=largest, S=smallest)
+============================================= Details Table for Corner ss0p6v125c ==============================================
+Clock /                                Launch Sink    Capture Sink      Launch     Capture        Late       Early       Local
+Skew Group                             Name           Name             Latency     Latency      Offset      Offset        Skew
+--------------------------------------------------------------------------------------------------------------------------------
+### Mode: func_mode, Scenario: func_mode::ss0p6v125c
+rclk
+                                   L   fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_59_/CK fpu_add_frac_dp/i_astg_xtra_regs/q_reg_12_/CK      0.27 r      0.09 r        --        --      0.18
+                                   L   fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_42_/CK fpu_add_frac_dp/i_astg_xtra_regs/q_reg_12_/CK      0.27 r      0.09 r        --        --      0.18
+                                   L   fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_45_/CK fpu_add_frac_dp/i_astg_xtra_regs/q_reg_12_/CK      0.27 r      0.09 r        --        --      0.18
+                                   L   fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_48_/CK fpu_add_frac_dp/i_astg_xtra_regs/q_reg_12_/CK      0.27 r      0.09 r        --        --      0.18
+                                   L   fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_56_/CK fpu_add_frac_dp/i_astg_xtra_regs/q_reg_12_/CK      0.27 r      0.09 r        --        --      0.18
+                                   S   fpu_add_frac_dp/i_astg_xtra_regs/q_reg_7_/CK fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_20_/CK      0.09 r      0.26 r        --        --     -0.17
+                                   S   fpu_add_frac_dp/i_astg_xtra_regs/q_reg_8_/CK fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_20_/CK      0.09 r      0.26 r        --        --     -0.17
+                                   S   fpu_add_frac_dp/i_astg_xtra_regs/q_reg_2_/CK fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_11_/CK      0.09 r      0.26 r        --        --     -0.17
+                                   S   fpu_add_frac_dp/i_astg_xtra_regs/q_reg_7_/CK fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_11_/CK      0.09 r      0.26 r        --        --     -0.17
+                                   S   fpu_add_frac_dp/i_astg_xtra_regs/q_reg_8_/CK fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_11_/CK      0.09 r      0.26 r        --        --     -0.17
+
+
+====================================================
+==== Local Skew Reporting for Corner ss0p6vm40c ====
+====================================================
+
+====================================== Summary Table for Corner ss0p6vm40c =======================================
+Clock /                               Attrs     Sinks    Global       Max    Local Skew   Max Setup    Max Hold
+Skew Group                                                 Skew   Latency    Pair Count  Local Skew  Local Skew
+------------------------------------------------------------------------------------------------------------------
+### Mode: turbo_mode, Scenario: turbo_mode::ss0p6vm40c
+rclk                                    M,D      1572      0.22      0.26        105550        0.17        0.17
+------------------------------------------------------------------------------------------------------------------
+All Clocks                                       1572      0.22      0.26                      0.17        0.17
+
+
+  r = latency reported is for a rising edge triggered event at the sink
+  f = latency reported is for a falling edge triggered event at the sink
+
+
+Showing 5 largest and 5 smallest datapoints per clock / skew group (L=largest, S=smallest)
+============================================= Details Table for Corner ss0p6vm40c ==============================================
+Clock /                                Launch Sink    Capture Sink      Launch     Capture        Late       Early       Local
+Skew Group                             Name           Name             Latency     Latency      Offset      Offset        Skew
+--------------------------------------------------------------------------------------------------------------------------------
+### Mode: turbo_mode, Scenario: turbo_mode::ss0p6vm40c
+rclk
+                                   L   fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_59_/CK fpu_add_frac_dp/i_astg_xtra_regs/q_reg_27_/CK      0.26 r      0.08 r        --        --      0.17
+                                   L   fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_42_/CK fpu_add_frac_dp/i_astg_xtra_regs/q_reg_27_/CK      0.26 r      0.08 r        --        --      0.17
+                                   L   fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_45_/CK fpu_add_frac_dp/i_astg_xtra_regs/q_reg_27_/CK      0.26 r      0.08 r        --        --      0.17
+                                   L   fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_48_/CK fpu_add_frac_dp/i_astg_xtra_regs/q_reg_27_/CK      0.26 r      0.08 r        --        --      0.17
+                                   L   fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_56_/CK fpu_add_frac_dp/i_astg_xtra_regs/q_reg_27_/CK      0.26 r      0.08 r        --        --      0.17
+                                   S   fpu_add_frac_dp/i_astg_xtra_regs/q_reg_7_/CK fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_30_/CK      0.08 r      0.25 r        --        --     -0.16
+                                   S   fpu_add_frac_dp/i_astg_xtra_regs/q_reg_8_/CK fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_30_/CK      0.08 r      0.25 r        --        --     -0.16
+                                   S   fpu_add_frac_dp/i_astg_xtra_regs/q_reg_2_/CK fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_26_/CK      0.08 r      0.25 r        --        --     -0.16
+                                   S   fpu_add_frac_dp/i_astg_xtra_regs/q_reg_7_/CK fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_26_/CK      0.08 r      0.25 r        --        --     -0.16
+                                   S   fpu_add_frac_dp/i_astg_xtra_regs/q_reg_8_/CK fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_26_/CK      0.08 r      0.25 r        --        --     -0.16
+                               (H) L   fpu_add_frac_dp/i_astg_xtra_regs/q_reg_2_/CK fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_42_/CK      0.08 r      0.26 r        --        --      0.17
+                               (H) L   fpu_add_frac_dp/i_astg_xtra_regs/q_reg_7_/CK fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_42_/CK      0.08 r      0.26 r        --        --      0.17
+                               (H) L   fpu_add_frac_dp/i_astg_xtra_regs/q_reg_7_/CK fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_6_/CK      0.08 r      0.26 r        --        --      0.17
+                               (H) L   fpu_add_frac_dp/i_astg_xtra_regs/q_reg_8_/CK fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_6_/CK      0.08 r      0.26 r        --        --      0.17
+                               (H) L   fpu_add_frac_dp/i_astg_xtra_regs/q_reg_8_/CK fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_42_/CK      0.08 r      0.26 r        --        --      0.17
+                               (H) S   fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_27_/CK fpu_add_frac_dp/i_astg_xtra_regs/q_reg_16_/CK      0.25 r      0.08 r        --        --     -0.16
+                               (H) S   fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_28_/CK fpu_add_frac_dp/i_astg_xtra_regs/q_reg_16_/CK      0.25 r      0.08 r        --        --     -0.16
+                               (H) S   fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_29_/CK fpu_add_frac_dp/i_astg_xtra_regs/q_reg_16_/CK      0.25 r      0.08 r        --        --     -0.16
+                               (H) S   fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_30_/CK fpu_add_frac_dp/i_astg_xtra_regs/q_reg_16_/CK      0.25 r      0.08 r        --        --     -0.16
+                               (H) S   fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_31_/CK fpu_add_frac_dp/i_astg_xtra_regs/q_reg_16_/CK      0.25 r      0.08 r        --        --     -0.16
+
+
+1

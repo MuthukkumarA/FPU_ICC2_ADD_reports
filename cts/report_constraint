@@ -1,0 +1,35 @@
+****************************************
+Report : constraint
+        -all_violators
+        -max_transition
+        -max_capacitance
+Design : fpu_add
+Version: T-2022.03-SP4
+Date   : Wed Jul 30 18:23:15 2025
+****************************************
+
+
+
+   Mode: func_mode Corner: ss0p6v125c
+   Scenario: func_mode::ss0p6v125c
+  ---------------------------------------------------------------------------
+   Number of max_transition violation(s): 0
+
+   Mode: turbo_mode Corner: ss0p6vm40c
+   Scenario: turbo_mode::ss0p6vm40c
+  ---------------------------------------------------------------------------
+   Number of max_transition violation(s): 0
+
+   Mode: func_mode Corner: ss0p6v125c
+   Scenario: func_mode::ss0p6v125c
+   max_capacitance                                                             
+                             Required        Actual                            
+   Net                      Capacitance    Capacitance       Slack  Violation  
+  ---------------------------------------------------------------------------
+   fpu_add_frac_dp/n402         5.48           4.09           1.39  (MET)      
+
+  ---------------------------------------------------------------------------
+   Number of max_capacitance violation(s): 0
+
+   Total number of violation(s): 0
+1

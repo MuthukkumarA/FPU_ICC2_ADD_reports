@@ -1,0 +1,24 @@
+****************************************
+Report : report_utilization
+Design : fpu_add
+Version: T-2022.03-SP4
+Date   : Wed Jul 30 18:23:29 2025
+****************************************
+Utilization Ratio:			0.5462
+Utilization options:
+ - Area calculation based on:		site_row of block fpu_add/cts
+ - Categories of objects excluded:	hard_macros macro_keepouts soft_macros io_cells hard_blockages 
+Total Area:				9035.5776
+Total Capacity Area:			9035.0448
+Total Area of cells:			4935.2820
+Area of excluded objects:
+ - hard_macros         :		0.0000
+ - macro_keepouts      :		0.0000
+ - soft_macros         :		0.0000
+ - io_cells            :		0.0000
+ - hard_blockages      :		0.0000
+
+Utilization of site-rows with:
+ - Site 'unit':				0.5462
+
+0.5462

@@ -1,0 +1,16 @@
+****************************************
+Report : global timing
+        -format { narrow }
+        -report_by design
+Design : fpu_add
+Version: T-2022.03-SP4
+Date   : Wed Jul 30 17:44:00 2025
+****************************************
+
+No setup violations found.
+
+
+No hold violations found.
+
+
+1

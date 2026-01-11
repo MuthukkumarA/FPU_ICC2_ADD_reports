@@ -1,0 +1,552 @@
+RM-info: Reporting stage set to route
+RM-info: Reporting timing and QoR ...
+
+****************************************
+Report : qor
+        -summary
+Design : fpu_add
+Version: T-2022.03-SP4
+Date   : Fri Aug  8 18:31:19 2025
+****************************************
+Information: Timer using 'PrimeTime Delay Calculation, SI, Timing Window Analysis'. (TIM-050)
+
+Timing
+---------------------------------------------------------------------------
+Context                                 WNS            TNS            NVE
+---------------------------------------------------------------------------
+func_mode::ss0p6v125c (Setup)           0.31           0.00              0
+turbo_mode::ss0p6vm40c (Setup)           0.00           0.00              0
+Design             (Setup)             0.00           0.00              0
+
+turbo_mode::ss0p6vm40c (Hold)           0.01           0.00              0
+Design             (Hold)              0.01           0.00              0
+---------------------------------------------------------------------------
+
+Miscellaneous
+---------------------------------------------------------------------------
+Cell Area (netlist):                           5026.79
+Cell Area (netlist and physical only):         5300.47
+Nets with DRC Violations:        3
+1
+Information: Timer using 'PrimeTime Delay Calculation, SI, Timing Window Analysis'. (TIM-050)
+****************************************
+Report : global timing
+        -format { narrow }
+        -report_by design
+Design : fpu_add
+Version: T-2022.03-SP4
+Date   : Fri Aug  8 18:31:20 2025
+****************************************
+
+No setup violations found.
+
+
+No hold violations found.
+
+
+1
+RM-info: Analyzing design violations ...
+
+RM-info: Reporting clock tree information and QoR ...
+
+ Info: Initializing timer in CLOCK_SYN_REPORT_MODE
+Information: The value of option cts.compile.enable_cell_relocation has been overridden to "leaf_only" to support latency-driven placement. (CTS-973)
+Warning: time.si_enable_analysis is on, it could increase the runtime and memory usage. 
+****************************************
+Report : clock qor
+        -type summary
+        -nosplit
+Design : fpu_add
+Version: T-2022.03-SP4
+Date   : Fri Aug  8 18:31:22 2025
+****************************************
+
+Attributes
+===========
+M Master Clock
+G Generated Clock
+& Internal Generated Clock
+U User Defined Skew Group
+D Default Skew Group
+* Generated Clock Balanced Separately
+
+=================================================
+==== Summary Reporting for Corner ss0p6v125c ====
+=================================================
+
+========================================================= Summary Table for Corner ss0p6v125c ==========================================================
+Clock /                               Attrs     Sinks Levels    Clock     Clock     Clock       Max    Global  Trans DRC  Cap DRC      Wire
+Skew Group                                                   Repeater  Repeater   Stdcell   Latency      Skew     Count     Count    Length
+                                                                Count      Area      Area
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+### Mode: func_mode, Scenario: func_mode::ss0p6v125c
+rclk                                    M,D      1572      7       58     18.12     52.88      0.27      0.23         0         0   4171.49
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+All Clocks                                       1572      7       58     18.12     52.88      0.27      0.23         0         0   4171.49
+
+
+Warning: Please use -largest / -smallest / -all switches with -show_verbose_paths / -show_paths to report the clock paths. (CTS-956)
+Warning: The scenario turbo_mode::ss0p6vm40c has max capacitance DRC fixing disabled using the set_scenario_status command.  High DRC count may be expected.
+=================================================
+==== Summary Reporting for Corner ss0p6vm40c ====
+=================================================
+
+========================================================= Summary Table for Corner ss0p6vm40c ==========================================================
+Clock /                               Attrs     Sinks Levels    Clock     Clock     Clock       Max    Global  Trans DRC  Cap DRC      Wire
+Skew Group                                                   Repeater  Repeater   Stdcell   Latency      Skew     Count     Count    Length
+                                                                Count      Area      Area
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+### Mode: turbo_mode, Scenario: turbo_mode::ss0p6vm40c
+rclk                                    M,D      1572      7       58     18.12     52.88      0.26      0.22         0         0   4171.49
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+All Clocks                                       1572      7       58     18.12     52.88      0.26      0.22         0         0   4171.49
+
+
+Warning: Please use -largest / -smallest / -all switches with -show_verbose_paths / -show_paths to report the clock paths. (CTS-956)
+1
+Max cores is set to 1, running the commands in serial manner.
+Running command : 'report_clock_qor -type latency -show_paths -nosplit' > ${REPORTS_DIR}/${CURRENT_STEP}/report_clock_qor.latency
+
+Running command : 'report_clock_qor -type area -nosplit' > ${REPORTS_DIR}/${CURRENT_STEP}/report_clock_qor.cell_area
+
+Running command : 'report_clock_qor -type structure -nosplit' > ${REPORTS_DIR}/${CURRENT_STEP}/report_clock_qor.structure
+
+Running command : 'report_clock_qor -type drc_violators -all -nosplit' > ${REPORTS_DIR}/${CURRENT_STEP}/report_clock_qor.drc_violators
+
+Running command : 'report_clock_timing -type summary -clock_synthesis_view -scenarios [get_scenarios -filter active] -nosplit' > ${REPORTS_DIR}/${CURRENT_STEP}/report_clock_timing.summary
+
+Running command : 'report_clock_timing -type skew -clock_synthesis_view -scenarios [get_scenarios -filter active] -nosplit' > ${REPORTS_DIR}/${CURRENT_STEP}/report_clock_timing.skew
+
+Running command : 'report_clock_timing -type latency -clock_synthesis_view -scenarios [get_scenarios -filter active] -nosplit' > ${REPORTS_DIR}/${CURRENT_STEP}/report_clock_timing.latency
+
+All command runs are done. Below is the status.
+
+Completed 'report_clock_qor -type latency -show_paths -nosplit' successfully.
+Output is in log '${REPORTS_DIR}/${CURRENT_STEP}/report_clock_qor.latency'
+
+Completed 'report_clock_qor -type area -nosplit' successfully.
+Output is in log '${REPORTS_DIR}/${CURRENT_STEP}/report_clock_qor.cell_area'
+
+Completed 'report_clock_qor -type structure -nosplit' successfully.
+Output is in log '${REPORTS_DIR}/${CURRENT_STEP}/report_clock_qor.structure'
+
+Completed 'report_clock_qor -type drc_violators -all -nosplit' successfully.
+Output is in log '${REPORTS_DIR}/${CURRENT_STEP}/report_clock_qor.drc_violators'
+
+Completed 'report_clock_timing -type summary -clock_synthesis_view -scenarios [get_scenarios -filter active] -nosplit' successfully.
+Output is in log '${REPORTS_DIR}/${CURRENT_STEP}/report_clock_timing.summary'
+
+Completed 'report_clock_timing -type skew -clock_synthesis_view -scenarios [get_scenarios -filter active] -nosplit' successfully.
+Output is in log '${REPORTS_DIR}/${CURRENT_STEP}/report_clock_timing.skew'
+
+Completed 'report_clock_timing -type latency -clock_synthesis_view -scenarios [get_scenarios -filter active] -nosplit' successfully.
+Output is in log '${REPORTS_DIR}/${CURRENT_STEP}/report_clock_timing.latency'
+
+RM-info: Running report_power ...
+
+RM-info: Running report_power ...
+
+****************************************
+Report : power
+        -significant_digits 2
+Design : fpu_add
+Version: T-2022.03-SP4
+Date   : Fri Aug  8 18:31:25 2025
+****************************************
+Information: Activity for scenario func_mode::ss0p6v125c was cached, no propagation required. (POW-005)
+Information: Activity for scenario turbo_mode::ss0p6vm40c was cached, no propagation required. (POW-005)
+Mode: func_mode
+Corner: ss0p6v125c
+Scenario: func_mode::ss0p6v125c
+Voltage: 0.60
+Temperature: 125.00
+
+Voltage Unit         : 1V
+Capacitance Unit     : 1fF
+Time Unit            : 1ns
+Temperature Unit     : 1C
+Dynamic Power Unit   : 1pW
+Leakage Power Unit   : 1pW
+
+Switched supply net power scaling:
+scaling for leakage power
+
+Supply nets:
+VDD (power) probability 1.00 (default)
+VSS (ground) probability 1.00 (default)
+
+  Cell Internal Power    = 3.91e+08 pW ( 64.5%)
+  Net Switching Power    = 2.15e+08 pW ( 35.5%)
+Total Dynamic Power      = 6.07e+08 pW (100.0%)
+
+Cell Leakage Power       = 4.11e+07 pW
+
+
+  Attributes
+  ----------
+      u  -  User defined power group
+      i  -  Includes clock pin internal power
+
+Power Group         Internal Power        Switching Power          Leakage Power            Total Power    (   %  )    Attrs
+-----------------------------------------------------------------------------------------------------------------------------
+io_pad                    0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+memory                    0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+black_box                 0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+clock_network             3.54e+08               1.46e+08               6.33e+05               5.01e+08    ( 77.2%)        i
+register                  1.75e+07               1.54e+07               8.18e+06               4.11e+07    (  6.3%)         
+sequential                0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+combinational             2.03e+07               5.38e+07               3.22e+07               1.06e+08    ( 16.4%)         
+-----------------------------------------------------------------------------------------------------------------------------
+Total                     3.91e+08 pW            2.15e+08 pW            4.11e+07 pW            6.48e+08 pW
+Mode: turbo_mode
+Corner: ss0p6vm40c
+Scenario: turbo_mode::ss0p6vm40c
+Voltage: 0.60
+Temperature: 125.00
+
+Voltage Unit         : 1V
+Capacitance Unit     : 1fF
+Time Unit            : 1ns
+Temperature Unit     : 1C
+Dynamic Power Unit   : 1pW
+Leakage Power Unit   : 1pW
+
+Switched supply net power scaling:
+scaling for leakage power
+
+Supply nets:
+VDD (power) probability 1.00 (default)
+VSS (ground) probability 1.00 (default)
+
+  Cell Internal Power    = N/A ( N/A )
+  Net Switching Power    = N/A ( N/A )
+Total Dynamic Power      = N/A (  0.0%)
+
+Cell Leakage Power       = 4.11e+07 pW
+
+
+  Attributes
+  ----------
+      u  -  User defined power group
+      i  -  Includes clock pin internal power
+
+Power Group         Internal Power        Switching Power          Leakage Power            Total Power    (   %  )    Attrs
+-----------------------------------------------------------------------------------------------------------------------------
+io_pad                         N/A                    N/A               0.00e+00               0.00e+00    (  0.0%)         
+memory                         N/A                    N/A               0.00e+00               0.00e+00    (  0.0%)         
+black_box                      N/A                    N/A               0.00e+00               0.00e+00    (  0.0%)         
+clock_network                  N/A                    N/A               6.33e+05               6.33e+05    (  1.5%)        i
+register                       N/A                    N/A               8.18e+06               8.18e+06    ( 19.9%)         
+sequential                     N/A                    N/A               0.00e+00               0.00e+00    (  0.0%)         
+combinational                  N/A                    N/A               3.22e+07               3.22e+07    ( 78.5%)         
+-----------------------------------------------------------------------------------------------------------------------------
+Total                          N/A                    N/A               4.11e+07 pW            4.11e+07 pW
+1
+RM-info: Reporting timing constraints ...
+
+Max cores is set to 1, running the commands in serial manner.
+Running command : 'report_modes -nosplit' > ${REPORTS_DIR}/${CURRENT_STEP}/report_modes
+
+Running command : 'report_pvt -nosplit' > ${REPORTS_DIR}/${CURRENT_STEP}/report_pvt
+
+Running command : 'report_corners [all_corners]' > ${REPORTS_DIR}/${CURRENT_STEP}/report_corners
+
+All command runs are done. Below is the status.
+
+Completed 'report_modes -nosplit' successfully.
+Output is in log '${REPORTS_DIR}/${CURRENT_STEP}/report_modes'
+
+Completed 'report_pvt -nosplit' successfully.
+Output is in log '${REPORTS_DIR}/${CURRENT_STEP}/report_pvt'
+
+Completed 'report_corners [all_corners]' successfully.
+Output is in log '${REPORTS_DIR}/${CURRENT_STEP}/report_corners'
+
+Information: The command 'check_mv_design' cleared the undo history. (UNDO-016)
+****************************************
+Report : check_mv_design
+        -erc_mode
+        -voltage_threshold 0
+Design : fpu_add
+Version: T-2022.03-SP4
+Date   : Fri Aug  8 18:31:26 2025
+****************************************
+
+---------- Power domain rule ----------
+No errors or warnings.
+
+---------- Supply set rule ----------
+No errors or warnings.
+
+---------- Supply net rule ----------
+Warning: Supply state(s) has not been defined on the supply net 'VDD'. (MV-099)
+Warning: Supply state(s) has not been defined on the supply net 'VSS'. (MV-099)
+Information: Total 2 MV-099 violations. (MV-080)
+
+---------- Supply port rule ----------
+No errors or warnings.
+
+---------- Isolation strategy rule ----------
+No errors or warnings.
+
+---------- Level shifter strategy rule ----------
+No errors or warnings.
+
+---------- Retention strategy rule ----------
+No errors or warnings.
+
+---------- Power switch strategy rule ----------
+No errors or warnings.
+
+---------- Repeater rule ----------
+No errors or warnings.
+
+---------- Terminal boundary rule ----------
+No errors or warnings.
+
+---------- Isolation cell rule ----------
+No errors or warnings.
+
+---------- Level shifter cell rule ----------
+No errors or warnings.
+
+---------- Retention cell rule ----------
+No errors or warnings.
+
+---------- Switch cell rule ----------
+No errors or warnings.
+
+---------- PGMUX rule ----------
+No errors or warnings.
+
+---------- Diode cell rule ----------
+No errors or warnings.
+
+---------- Model rule ----------
+No errors or warnings.
+
+---------- Isolation rule ----------
+No errors or warnings.
+
+---------- Voltage shifting rule ----------
+No errors or warnings.
+
+---------- Tie-off connection rule ----------
+No errors or warnings.
+
+---------- Analog net rule ----------
+No errors or warnings.
+
+---------- Physical block pin rule ----------
+No errors or warnings.
+
+---------- PG pin rule ----------
+No errors or warnings.
+
+---------- Signal pin rule ----------
+No errors or warnings.
+
+---------- Summary ----------
+Information: Total 0 error(s) and 2 warning(s) from check_mv_design. (MV-082)
+1
+****************************************
+Report : check_mv_design
+Design : fpu_add
+Version: T-2022.03-SP4
+Date   : Fri Aug  8 18:31:26 2025
+****************************************
+
+---------- Power domain rule ----------
+No errors or warnings.
+
+---------- Supply set rule ----------
+No errors or warnings.
+
+---------- Supply net rule ----------
+Warning: Supply state(s) has not been defined on the supply net 'VDD'. (MV-099)
+Warning: Supply state(s) has not been defined on the supply net 'VSS'. (MV-099)
+Information: Total 2 MV-099 violations. (MV-080)
+
+---------- Supply port rule ----------
+No errors or warnings.
+
+---------- Isolation strategy rule ----------
+No errors or warnings.
+
+---------- Level shifter strategy rule ----------
+No errors or warnings.
+
+---------- Retention strategy rule ----------
+No errors or warnings.
+
+---------- Power switch strategy rule ----------
+No errors or warnings.
+
+---------- Repeater rule ----------
+No errors or warnings.
+
+---------- Terminal boundary rule ----------
+No errors or warnings.
+
+---------- Isolation cell rule ----------
+No errors or warnings.
+
+---------- Level shifter cell rule ----------
+No errors or warnings.
+
+---------- Retention cell rule ----------
+No errors or warnings.
+
+---------- Switch cell rule ----------
+No errors or warnings.
+
+---------- PGMUX rule ----------
+No errors or warnings.
+
+---------- Diode cell rule ----------
+No errors or warnings.
+
+---------- Model rule ----------
+No errors or warnings.
+
+---------- Isolation rule ----------
+No errors or warnings.
+
+---------- Voltage shifting rule ----------
+No errors or warnings.
+
+---------- Tie-off connection rule ----------
+No errors or warnings.
+
+---------- Analog net rule ----------
+No errors or warnings.
+
+---------- Physical block pin rule ----------
+No errors or warnings.
+
+---------- PG pin rule ----------
+No errors or warnings.
+
+---------- Signal pin rule ----------
+No errors or warnings.
+
+---------- Summary ----------
+Information: Total 0 error(s) and 2 warning(s) from check_mv_design. (MV-082)
+1
+Checking secondary net through power switch is enabled. 
+Secondary net will be checked together from primary net. They will be treated as the same net
+Primary Net : VDD    Secondary Net:
+Primary Net : VSS    Secondary Net:
+Loading cell instances...
+Number of Standard Cells: 11503
+Number of Macro Cells: 0
+Number of IO Pad Cells: 0
+Number of Blocks: 0
+Loading P/G wires and vias...
+Number of VDD Wires: 3102
+Number of VDD Vias: 3991
+Number of VDD Terminals: 12
+**************Verify net VDD connectivity*****************
+  Number of floating wires: 0
+  Number of floating vias: 0
+  Number of floating std cells: 0
+  Number of floating hard macros: 0
+  Number of floating I/O pads: 0
+  Number of floating terminals: 0
+  Number of floating hierarchical blocks: 0
+************************************************************
+Loading cell instances...
+Loading P/G wires and vias...
+Number of VSS Wires: 2459
+Number of VSS Vias: 3185
+Number of VSS Terminals: 10
+**************Verify net VSS connectivity*****************
+  Number of floating wires: 0
+  Number of floating vias: 0
+  Number of floating std cells: 0
+  Number of floating hard macros: 0
+  Number of floating I/O pads: 0
+  Number of floating terminals: 0
+  Number of floating hierarchical blocks: 0
+************************************************************
+Overall runtime: 0 seconds.
+RM-info: Reporting design information ...
+
+****************************************
+Report : report_utilization
+Design : fpu_add
+Version: T-2022.03-SP4
+Date   : Fri Aug  8 18:31:26 2025
+****************************************
+Utilization Ratio:			0.5564
+Utilization options:
+ - Area calculation based on:		site_row of block fpu_add/route
+ - Categories of objects excluded:	hard_macros macro_keepouts soft_macros io_cells hard_blockages 
+Total Area:				9035.5776
+Total Capacity Area:			9035.0448
+Total Area of cells:			5026.7904
+Area of excluded objects:
+ - hard_macros         :		0.0000
+ - macro_keepouts      :		0.0000
+ - soft_macros         :		0.0000
+ - io_cells            :		0.0000
+ - hard_blockages      :		0.0000
+
+Utilization of site-rows with:
+ - Site 'unit':				0.5564
+
+0.5564
+RM-info: Checking design issues ...
+
+RM-info: Reporting units ...
+
+RM-info: Reporting non-default app option settings ...
+
+RM-info: Reporting size_only and dont_touch information ...
+
+RM-info: Reporting ideal_network information ...
+
+****************************************
+Report : Report drc errors
+Design : fpu_add
+Data   : zroute.err
+Type   : error_type
+Version: T-2022.03-SP4
+Date   : Fri Aug  8 18:31:28 2025
+****************************************
+
+ErrorSet                                    Total   Visible     Fixed   Ignored
+--------------------------------------------------------------------------------
+Design : fpu_add                            73      73          0       0
+      Data : zroute.err                     73      73          0       0
+            Diff net spacing                16      16          0       0
+                M1 (19)                     16      16          0       0
+            Diff net via-cut spacing        10      10          0       0
+                VIA1 (20)                   10      10          0       0
+            Edge-line via spacing           7       7           0       0
+                M1 (19)                     7       7           0       0
+            Off-grid                        1       1           0       0
+                M1 (19)                     1       1           0       0
+            Same net via-cut spacing        19      19          0       0
+                VIA1 (20)                   19      19          0       0
+            Short                           20      20          0       0
+                M1 (19)                     18      18          0       0
+                M2 (21)                     2       2           0       0
+1
+Information: write_qor_data is capturing data for label route to the ./qor_data directory.  (RPT-180)
+Information: Running write_qor_data for label 'route' and report 'report_design'  (RPT-190)
+Information: Running write_qor_data for label 'route' and report 'report_multibit'  (RPT-190)
+Information: Running write_qor_data for label 'route' and report 'report_threshold_voltage_groups'  (RPT-190)
+Information: Running write_qor_data for label 'route' and report 'report_utilization'  (RPT-190)
+Information: Running write_qor_data for label 'route' and report 'report_qor'  (RPT-190)
+Information: Running write_qor_data for label 'route' and report 'report_global_timing'  (RPT-190)
+Information: Running write_qor_data for label 'route' and report 'report_constraints'  (RPT-190)
+Information: Running write_qor_data for label 'route' and report 'report_clock_gating'  (RPT-190)
+Information: Running write_qor_data for label 'route' and report 'report_power'  (RPT-190)
+Information: Using scenario func_mode::ss0p6v125c for dynamic power in summary reports.  (RPT-134)
+Information: Using scenario func_mode::ss0p6v125c for leakage power in summary reports.  (RPT-134)
+Information: Running write_qor_data for label 'route' and report 'report_congestion'  (RPT-190)
+Information: Running write_qor_data for label 'route' and report 'check_routes'  (RPT-190)
+Information: compare_qor_data has written the QORsum report.  View it using view_qor_data -location ./compare_qor_data/index.html  (RPT-200)
+Information: 3 out of 8 LGL-050 messages were not printed due to limit 5 (after 'source' at icc2_shell-2.udOcIj:3) (MSG-3913)
+Information: 5360 out of 5370 POW-046 messages were not printed due to limit 10 (after 'source' at icc2_shell-2.udOcIj:3) (MSG-3913)

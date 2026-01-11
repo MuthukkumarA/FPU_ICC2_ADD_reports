@@ -1,0 +1,27 @@
+****************************************
+Report : Report drc errors
+Design : fpu_add
+Data   : zroute.err
+Type   : error_type
+Version: T-2022.03-SP4
+Date   : Fri Aug  8 18:31:28 2025
+****************************************
+
+ErrorSet                                    Total   Visible     Fixed   Ignored
+--------------------------------------------------------------------------------
+Design : fpu_add                            73      73          0       0
+      Data : zroute.err                     73      73          0       0
+            Diff net spacing                16      16          0       0
+                M1 (19)                     16      16          0       0
+            Diff net via-cut spacing        10      10          0       0
+                VIA1 (20)                   10      10          0       0
+            Edge-line via spacing           7       7           0       0
+                M1 (19)                     7       7           0       0
+            Off-grid                        1       1           0       0
+                M1 (19)                     1       1           0       0
+            Same net via-cut spacing        19      19          0       0
+                VIA1 (20)                   19      19          0       0
+            Short                           20      20          0       0
+                M1 (19)                     18      18          0       0
+                M2 (21)                     2       2           0       0
+1

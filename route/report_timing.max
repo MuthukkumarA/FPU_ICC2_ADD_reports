@@ -1,0 +1,1161 @@
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -report_by group
+        -nosplit
+        -input_pins
+        -nets
+        -transition_time
+        -capacitance
+        -crosstalk_delta
+        -derate
+        -attributes
+        -physical
+Design : fpu_add
+Version: T-2022.03-SP4
+Date   : Fri Aug  8 18:31:20 2025
+****************************************
+Information: Timer using 'PrimeTime Delay Calculation, SI, Timing Window Analysis'. (TIM-050)
+
+  Startpoint: add_dest_rdy (input port clocked by rclk)
+  Endpoint: fpu_add_frac_dp/i_a3stg_frac2/q_reg_29_ (rising edge-triggered flip-flop clocked by rclk)
+  Mode: func_mode
+  Corner: ss0p6v125c
+  Scenario: func_mode::ss0p6v125c
+  Path Group: **in2reg_default**
+  Path Type: max
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                                                         Fanout    Cap      Trans     Derate   Delta     Incr      Path          Location       Attributes
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  clock rclk (rise edge)                                                                                                        0.00      0.00
+  clock network delay (propagated)                                                                                              0.14      0.14
+  input external delay                                                                                                          0.50      0.64 r
+  add_dest_rdy (in)                                                                                 0.00      1.00              0.00      0.64 r    (0.13,4.48)
+  add_dest_rdy (net)                                                               1      1.97
+  eco_cell_154/A (SAEDRVT14_BUF_20)                                                                 0.00      1.00      --      0.00      0.64 r    (4.51,4.96)
+  eco_cell_154/X (SAEDRVT14_BUF_20)                                                                 0.00      1.00              0.01      0.65 r    (5.34,4.78)
+  eco_net_154 (net)                                                                1      6.27
+  fpu_add_ctl/U3/A (SAEDRVT14_AN2B_MM_6)                                                            0.00      1.00      0.00    0.00      0.65 r    (32.64,59.50)
+  fpu_add_ctl/U3/X (SAEDRVT14_AN2B_MM_6)                                                            0.04      1.00              0.05      0.70 f    (33.38,59.62)
+  fpu_add_ctl/HFSNET_48 (net)                                                     40     40.45
+  fpu_add_ctl/HFSINV_16090_4803/A (SAEDRVT14_INV_2)                                                 0.04      1.00      0.00    0.00      0.70 f    (31.60,59.49)
+  fpu_add_ctl/HFSINV_16090_4803/X (SAEDRVT14_INV_2)                                                 0.07      1.00              0.07      0.77 r    (31.53,59.49)
+  fpu_add_ctl/HFSNET_29 (net)                                                     28     23.54
+  fpu_add_ctl/HFSBUF_2043_4801/A (SAEDRVT14_DEL_R2V1_2)                                             0.07      1.00      0.00    0.00      0.77 r    (34.97,75.70)
+  fpu_add_ctl/HFSBUF_2043_4801/X (SAEDRVT14_DEL_R2V1_2)                                             0.06      1.00              0.11      0.88 r    (35.23,75.70)
+  fpu_add_ctl/HFSNET_5 (net)                                                      29     20.30
+  fpu_add_ctl/U474/A2 (SAEDRVT14_AN2_MM_1)                                                          0.06      1.00      0.00    0.00      0.88 r    (42.05,78.64)
+  fpu_add_ctl/U474/X (SAEDRVT14_AN2_MM_1)                                                           0.07      1.00              0.09      0.97 r    (42.33,78.70)
+  fpu_add_ctl/a2stg_shr_frac2_shr_int (net)                                        5     12.32
+  fpu_add_frac_dp/U2096/A1 (SAEDRVT14_ND2_CDC_4)                                                    0.07      1.00      0.01    0.01      0.98 r    (65.21,15.75)
+  fpu_add_frac_dp/U2096/X (SAEDRVT14_ND2_CDC_4)                                                     0.03      1.00              0.05      1.03 f    (65.19,15.58)
+  fpu_add_frac_dp/n2461 (net)                                                      7      6.81
+  fpu_add_frac_dp/clock_opt_cts_opt_gre_mt_inst_10461/A (SAEDRVT14_DEL_R2V2_1)                      0.03      1.00      0.00    0.00      1.03 f    (62.23,16.32)
+  fpu_add_frac_dp/clock_opt_cts_opt_gre_mt_inst_10461/X (SAEDRVT14_DEL_R2V2_1)                      0.08      1.00              0.11      1.14 f    (62.53,16.29)
+  fpu_add_frac_dp/gre_net_1800 (net)                                              13      7.75
+  fpu_add_frac_dp/ctmTdsLR_1_2090/B1 (SAEDRVT14_OAI22_0P5)                                          0.08      1.00      0.01    0.01      1.15 f    (55.06,19.86)
+  fpu_add_frac_dp/ctmTdsLR_1_2090/X (SAEDRVT14_OAI22_0P5)                                           0.04      1.00              0.06      1.21 r    (54.95,19.91)
+  fpu_add_frac_dp/tmp_net469 (net)                                                 1      0.74
+  fpu_add_frac_dp/ctmTdsLR_2_2091/A2 (SAEDRVT14_NR2_MM_0P5)                                         0.04      1.00      0.02    0.02      1.22 r    (55.28,19.33)
+  fpu_add_frac_dp/ctmTdsLR_2_2091/X (SAEDRVT14_NR2_MM_0P5)                                          0.02      1.00              0.03      1.26 f    (55.39,19.30)
+  fpu_add_frac_dp/n1913 (net)                                                      1      0.65
+  fpu_add_frac_dp/clock_opt_cts_opt_ctmTdsLR_1_10365/B2 (SAEDRVT14_OAI211_0P5)                      0.02      1.00      0.00    0.00      1.26 f    (55.35,18.69)
+  fpu_add_frac_dp/clock_opt_cts_opt_ctmTdsLR_1_10365/X (SAEDRVT14_OAI211_0P5)                       0.02      1.00              0.04      1.30 r    (54.91,18.70)
+  fpu_add_frac_dp/tmp_net1666 (net)                                                1      1.14
+  fpu_add_frac_dp/clock_opt_cts_opt_ctmTdsLR_1_10168/A1 (SAEDRVT14_EO2_0P5)                         0.02      1.00      0.00    0.00      1.30 r    (54.10,23.44)
+  fpu_add_frac_dp/clock_opt_cts_opt_ctmTdsLR_1_10168/X (SAEDRVT14_EO2_0P5)                          0.01      1.00              0.03      1.34 f    (53.87,23.49)
+  fpu_add_frac_dp/a3stg_frac2_in[29] (net)                                         1      0.55
+  fpu_add_frac_dp/i_a3stg_frac2/U65/A (SAEDRVT14_INV_S_0P5)                                         0.01      1.00      0.00    0.00      1.34 f    (53.36,25.31)
+  fpu_add_frac_dp/i_a3stg_frac2/U65/X (SAEDRVT14_INV_S_0P5)                                         0.01      1.00              0.01      1.35 r    (53.28,25.31)
+  fpu_add_frac_dp/i_a3stg_frac2/n96 (net)                                          1      0.67
+  fpu_add_frac_dp/i_a3stg_frac2/U66/A1 (SAEDRVT14_NR2_MM_0P5)                                       0.01      1.00      0.00    0.00      1.35 r    (52.10,25.86)
+  fpu_add_frac_dp/i_a3stg_frac2/U66/X (SAEDRVT14_NR2_MM_0P5)                                        0.03      1.00              0.01      1.36 f    (52.14,25.90)
+  fpu_add_frac_dp/i_a3stg_frac2/N32 (net)                                          1      0.62
+  fpu_add_frac_dp/i_a3stg_frac2/q_reg_29_/D (SAEDRVT14_FSDPQ_V2LP_1)                                0.03      1.00      0.00    0.00      1.37 f    (51.43,27.11)     s, n
+  data arrival time                                                                                                                       1.37
+
+  clock rclk (rise edge)                                                                                                        1.67      1.67
+  clock network delay (propagated)                                                                                              0.05      1.71
+  fpu_add_frac_dp/i_a3stg_frac2/q_reg_29_/CK (SAEDRVT14_FSDPQ_V2LP_1)                               0.03      1.00      0.00    0.00      1.71 r    (52.62,27.10)     s, n
+  library setup time                                                                                          1.00             -0.03      1.68
+  data required time                                                                                                                      1.68
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                                                      1.68
+  data arrival time                                                                                                                      -1.37
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                                             0.31
+
+
+
+  Startpoint: fpu_add_ctl/i_a1stg_op/q_reg_2_ (rising edge-triggered flip-flop clocked by rclk)
+  Endpoint: a1stg_step (output port clocked by rclk)
+  Mode: func_mode
+  Corner: ss0p6v125c
+  Scenario: func_mode::ss0p6v125c
+  Path Group: **reg2out_default**
+  Path Type: max
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                                                         Fanout    Cap      Trans     Derate   Delta     Incr      Path          Location       Attributes
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  clock rclk (rise edge)                                                                                                        0.00      0.00
+  clock network delay (propagated)                                                                                              0.10      0.10
+
+  fpu_add_ctl/i_a1stg_op/q_reg_2_/CK (SAEDRVT14_FSDPQ_V2LP_1)                                       0.02      1.00              0.00      0.10 r    (12.00,87.10)     s, n
+  fpu_add_ctl/i_a1stg_op/q_reg_2_/Q (SAEDRVT14_FSDPQ_V2LP_1)                                        0.04      1.00              0.07      0.17 r    (12.06,87.09)     s, n
+  fpu_add_ctl/i_a1stg_op/q[2] (net)                                                6      7.52
+  fpu_add_ctl/U12/A (SAEDRVT14_INV_0P5)                                                             0.04      1.00      0.00    0.00      0.18 r    (25.46,77.49)
+  fpu_add_ctl/U12/X (SAEDRVT14_INV_0P5)                                                             0.06      1.00              0.07      0.25 f    (25.53,77.49)
+  fpu_add_ctl/n258 (net)                                                           5      5.81
+  fpu_add_ctl/U13/A1 (SAEDRVT14_ND2_MM_0P5)                                                         0.06      1.00      0.02    0.02      0.27 f    (25.38,81.63)
+  fpu_add_ctl/U13/X (SAEDRVT14_ND2_MM_0P5)                                                          0.04      1.00              0.06      0.33 r    (25.31,81.66)
+  fpu_add_ctl/n194 (net)                                                           3      2.28
+  fpu_add_ctl/U14/A3 (SAEDRVT14_AN3_0P5)                                                            0.04      1.00      0.01    0.01      0.33 r    (23.62,82.18)
+  fpu_add_ctl/U14/X (SAEDRVT14_AN3_0P5)                                                             0.01      1.00              0.05      0.38 r    (23.24,82.29)
+  fpu_add_ctl/n192 (net)                                                           2      1.34
+  fpu_add_ctl/U15/A (SAEDRVT14_ND2B_0P75)                                                           0.01      1.00      0.00    0.00      0.38 r    (24.94,82.90)
+  fpu_add_ctl/U15/X (SAEDRVT14_ND2B_0P75)                                                           0.07      1.00              0.09      0.47 r    (25.70,82.96)
+  fpu_add_ctl/n205 (net)                                                           8      5.06
+  fpu_add_ctl/U16/A (SAEDRVT14_INV_0P5)                                                             0.07      1.00      0.02    0.02      0.49 r    (26.49,82.91)
+  fpu_add_ctl/U16/X (SAEDRVT14_INV_0P5)                                                             0.04      1.00              0.07      0.56 f    (26.57,82.91)
+  fpu_add_ctl/n206 (net)                                                           5      2.92
+  fpu_add_ctl/U17/A1 (SAEDRVT14_OR2_MM_0P75)                                                        0.04      1.00      0.01    0.01      0.56 f    (24.94,78.10)
+  fpu_add_ctl/U17/X (SAEDRVT14_OR2_MM_0P75)                                                         0.06      1.00              0.07      0.64 f    (24.72,78.11)
+  fpu_add_ctl/a1stg_step (net)                                                     7      8.16
+  HFSINV_2704_4708/A (SAEDRVT14_INV_S_3)                                                            0.06      1.00      0.00    0.01      0.64 f    (24.12,78.22)
+  HFSINV_2704_4708/X (SAEDRVT14_INV_S_3)                                                            0.08      1.00              0.09      0.73 r    (24.12,77.98)
+  HFSNET_73 (net)                                                                 36     38.41
+  eco_cell_160/A (SAEDRVT14_BUF_20)                                                                 0.08      1.00      0.01    0.01      0.74 r    (93.53,94.24)
+  eco_cell_160/X (SAEDRVT14_BUF_20)                                                                 0.01      1.00              0.04      0.78 r    (94.37,94.42)
+  a1stg_step (net)                                                                 6     15.17
+  a1stg_step (out)                                                                                  0.01      1.00      0.00    0.00      0.78 r    (95.32,96.67)
+  data arrival time                                                                                                                       0.78
+
+  clock rclk (rise edge)                                                                                                        1.67      1.67
+  clock network delay (propagated)                                                                                              0.17      1.83
+  output external delay                                                                                                        -0.50      1.33
+  data required time                                                                                                                      1.33
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                                                      1.33
+  data arrival time                                                                                                                      -0.78
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                                             0.55
+
+
+
+  Startpoint: add_dest_rdy (input port clocked by rclk)
+  Endpoint: add_id_out_in[9] (output port clocked by rclk)
+  Mode: func_mode
+  Corner: ss0p6v125c
+  Scenario: func_mode::ss0p6v125c
+  Path Group: **in2out_default**
+  Path Type: max
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                                                         Fanout    Cap      Trans     Derate   Delta     Incr      Path          Location       Attributes
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  clock rclk (rise edge)                                                                                                        0.00      0.00
+  clock network delay (propagated)                                                                                              0.14      0.14
+  input external delay                                                                                                          0.50      0.64 f
+  add_dest_rdy (in)                                                                                 0.00      1.00              0.00      0.64 f    (0.13,4.48)
+  add_dest_rdy (net)                                                               1      1.98
+  eco_cell_154/A (SAEDRVT14_BUF_20)                                                                 0.00      1.00      --      0.00      0.64 f    (4.51,4.96)
+  eco_cell_154/X (SAEDRVT14_BUF_20)                                                                 0.00      1.00              0.01      0.65 f    (5.34,4.78)
+  eco_net_154 (net)                                                                1      6.27
+  fpu_add_ctl/U3/A (SAEDRVT14_AN2B_MM_6)                                                            0.00      1.00      0.00    0.00      0.65 f    (32.64,59.50)
+  fpu_add_ctl/U3/X (SAEDRVT14_AN2B_MM_6)                                                            0.04      1.00              0.05      0.70 r    (33.38,59.62)
+  fpu_add_ctl/HFSNET_48 (net)                                                     40     39.68
+  fpu_add_ctl/HFSBUF_15943_4805/A (SAEDRVT14_BUF_6)                                                 0.04      1.00      0.00    0.00      0.70 r    (33.08,61.31)
+  fpu_add_ctl/HFSBUF_15943_4805/X (SAEDRVT14_BUF_6)                                                 0.03      1.00              0.05      0.75 r    (32.70,61.18)
+  fpu_add_ctl/HFSNET_31 (net)                                                     34     29.81
+  fpu_add_ctl/HFSBUF_993_4804/A (SAEDRVT14_BUF_1P5)                                                 0.03      1.00      0.00    0.00      0.75 r    (38.41,84.10)
+  fpu_add_ctl/HFSBUF_993_4804/X (SAEDRVT14_BUF_1P5)                                                 0.05      1.00              0.06      0.81 r    (38.26,84.11)
+  fpu_add_ctl/a6stg_step (net)                                                    16     12.14
+  fpu_add_ctl/U362/A2 (SAEDRVT14_NR2_3)                                                             0.05      1.00      0.00    0.01      0.82 r    (48.99,91.32)
+  fpu_add_ctl/U362/X (SAEDRVT14_NR2_3)                                                              0.01      1.00              0.05      0.87 f    (49.65,91.31)
+  fpu_add_ctl/n210 (net)                                                          10      6.88
+  fpu_add_ctl/U364/B2 (SAEDRVT14_AO222_1)                                                           0.01      1.00      0.00    0.00      0.87 f    (47.66,91.29)
+  fpu_add_ctl/U364/X (SAEDRVT14_AO222_1)                                                            0.05      1.00              0.09      0.95 f    (48.32,91.31)
+  fpu_add_ctl/add_id_out_in[9] (net)                                               2      7.53
+  eco_cell_162/A (SAEDRVT14_BUF_20)                                                                 0.05      1.00      0.02    0.02      0.98 f    (93.53,93.04)
+  eco_cell_162/X (SAEDRVT14_BUF_20)                                                                 0.00      1.00              0.03      1.00 f    (94.37,93.22)
+  add_id_out_in[9] (net)                                                           1      0.33
+  add_id_out_in[9] (out)                                                                            0.00      1.00      0.00    0.00      1.00 f    (93.52,96.67)
+  data arrival time                                                                                                                       1.00
+
+  clock rclk (rise edge)                                                                                                        1.67      1.67
+  clock network delay (propagated)                                                                                              0.17      1.83
+  output external delay                                                                                                        -0.50      1.33
+  data required time                                                                                                                      1.33
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                                                      1.33
+  data arrival time                                                                                                                      -1.00
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                                             0.33
+
+
+
+  Startpoint: fpu_add_frac_dp/i_astg_xtra_regs/q_reg_0_ (rising edge-triggered flip-flop clocked by rclk)
+  Endpoint: fpu_add_frac_dp/i_a4stg_rnd_frac_pre1/q_reg_7_ (rising edge-triggered flip-flop clocked by rclk)
+  Mode: func_mode
+  Corner: ss0p6v125c
+  Scenario: func_mode::ss0p6v125c
+  Path Group: rclk
+  Path Type: max
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                                                                                  Fanout    Cap      Trans     Derate   Delta     Incr      Path          Location       Attributes
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  clock rclk (rise edge)                                                                                                                                 0.00      0.00
+  clock network delay (propagated)                                                                                                                       0.09      0.09
+
+  fpu_add_frac_dp/i_astg_xtra_regs/q_reg_0_/CK (SAEDLVT14_FSDPQ_V2LP_1)                                                      0.01      1.00              0.00      0.09 r    (46.92,49.30)     s, n
+  fpu_add_frac_dp/i_astg_xtra_regs/q_reg_0_/Q (SAEDLVT14_FSDPQ_V2LP_1)                                                       0.01      1.00              0.03      0.12 f    (46.99,49.31)     s, n
+  fpu_add_frac_dp/i_astg_xtra_regs/q[0] (net)                                                               1      0.96
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ZBUF_2_inst_5423/A (SAEDLVT14_BUF_CDC_4)                                               0.01      1.00      0.00    0.00      0.12 f    (47.80,48.10)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ZBUF_2_inst_5423/X (SAEDLVT14_BUF_CDC_4)                                               0.01      1.00              0.01      0.13 f    (48.11,47.98)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ZBUF_2_0 (net)                                                        1      3.75
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U356/A (SAEDLVT14_ADDF_V1_2)                                                           0.01      1.00      0.00    0.00      0.13 f    (59.96,29.38)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U356/CO (SAEDLVT14_ADDF_V1_2)                                                          0.01      1.00              0.02      0.15 f    (60.98,29.50)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n503 (net)                                                            1      1.27
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U357/CI (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00      0.00    0.00      0.15 f    (63.93,28.96)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U357/CO (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00              0.02      0.17 f    (64.68,28.93)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n504 (net)                                                            1      0.90
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U358/CI (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00      0.00    0.00      0.17 f    (63.93,30.16)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U358/CO (SAEDLVT14_ADDF_V2_2)                                                          0.00      1.00              0.02      0.19 f    (64.68,30.12)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n505 (net)                                                            1      0.80
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U359/CI (SAEDLVT14_ADDF_V2_2)                                                          0.00      1.00      --      0.00      0.19 f    (65.18,30.64)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U359/CO (SAEDLVT14_ADDF_V2_2)                                                          0.00      1.00              0.02      0.20 f    (65.94,30.68)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n506 (net)                                                            1      0.79
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U360/CI (SAEDLVT14_ADDF_V2_2)                                                          0.00      1.00      0.00    0.00      0.20 f    (66.07,29.44)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U360/CO (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00              0.02      0.22 f    (66.82,29.48)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n507 (net)                                                            1      1.08
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U361/CI (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00      0.00    0.00      0.22 f    (68.02,28.96)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U361/CO (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00              0.02      0.24 f    (67.27,28.93)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n508 (net)                                                            1      1.15
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U362/CI (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00      0.00    0.00      0.24 f    (66.02,27.76)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U362/CO (SAEDLVT14_ADDF_V2_2)                                                          0.00      1.00              0.02      0.25 f    (65.27,27.73)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n509 (net)                                                            1      0.78
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U363/CI (SAEDLVT14_ADDF_V2_2)                                                          0.00      1.00      0.00    0.00      0.25 f    (65.80,28.96)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U363/CO (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00              0.02      0.27 f    (65.05,28.93)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n510 (net)                                                            1      1.09
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U364/CI (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00      0.00    0.00      0.27 f    (63.80,27.76)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U364/CO (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00              0.02      0.29 f    (63.05,27.73)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n511 (net)                                                            1      0.99
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U365/CI (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00      0.00    0.00      0.29 f    (61.58,27.76)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U365/CO (SAEDLVT14_ADDF_V2_2)                                                          0.00      1.00              0.02      0.30 f    (60.83,27.73)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n512 (net)                                                            1      0.79
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U366/CI (SAEDLVT14_ADDF_V2_2)                                                          0.00      1.00      0.00    0.00      0.30 f    (60.77,27.04)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U366/CO (SAEDLVT14_ADDF_V2_2)                                                          0.00      1.00              0.02      0.32 f    (60.02,27.08)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n513 (net)                                                            1      0.81
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U367/CI (SAEDLVT14_ADDF_V2_2)                                                          0.00      1.00      0.00    0.00      0.32 f    (59.58,28.24)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U367/CO (SAEDLVT14_ADDF_V2_2)                                                          0.00      1.00              0.02      0.33 f    (58.83,28.28)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n514 (net)                                                            1      0.87
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U368/CI (SAEDLVT14_ADDF_V2_2)                                                          0.00      1.00      0.00    0.00      0.33 f    (58.10,29.44)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U368/CO (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00              0.02      0.35 f    (57.35,29.48)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n515 (net)                                                            1      1.10
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U369/CI (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00      0.00    0.00      0.35 f    (56.62,32.56)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U369/CO (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00              0.02      0.37 f    (55.87,32.52)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n516 (net)                                                            1      1.34
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U370/CI (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00      0.00    0.00      0.37 f    (54.85,36.16)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U370/CO (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00              0.02      0.39 f    (54.10,36.12)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n519 (net)                                                            2      2.22
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U376/A (SAEDLVT14_INV_4)                                                               0.01      1.00      0.00    0.00      0.39 f    (54.24,38.62)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U376/X (SAEDLVT14_INV_4)                                                               0.00      1.00              0.00      0.39 r    (54.24,38.38)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n521 (net)                                                            1      1.28
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U377/A1 (SAEDLVT14_OAI21_4)                                                            0.00      1.00      0.00    0.00      0.39 r    (54.17,39.07)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U377/X (SAEDLVT14_OAI21_4)                                                             0.01      1.00              0.01      0.40 f    (53.95,39.10)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n529 (net)                                                            2      0.97
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U385/A1 (SAEDLVT14_AOI21_0P5)                                                          0.01      1.00      0.00    0.00      0.40 f    (53.28,40.32)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U385/X (SAEDLVT14_AOI21_0P5)                                                           0.02      1.00              0.02      0.42 r    (53.18,40.26)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n533 (net)                                                            2      1.13
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U391/A1 (SAEDLVT14_OAI21_2)                                                            0.02      1.00      0.00    0.00      0.42 r    (51.88,39.68)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U391/X (SAEDLVT14_OAI21_2)                                                             0.01      1.00              0.01      0.43 f    (51.70,39.68)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n541 (net)                                                            2      0.91
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U399/A1 (SAEDLVT14_AOI21_0P5)                                                          0.01      1.00      0.00    0.00      0.43 f    (50.77,40.32)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U399/X (SAEDLVT14_AOI21_0P5)                                                           0.02      1.00              0.02      0.45 r    (50.66,40.26)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n545 (net)                                                            2      1.40
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U405/A1 (SAEDLVT14_OAI21_3)                                                            0.02      1.00      0.00    0.00      0.45 r    (50.32,40.93)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U405/X (SAEDLVT14_OAI21_3)                                                             0.01      1.00              0.02      0.46 f    (50.11,40.90)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n553 (net)                                                            2      1.31
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U413/A1 (SAEDLVT14_AOI21_0P5)                                                          0.01      1.00      0.00    0.00      0.46 f    (48.62,41.52)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U413/X (SAEDLVT14_AOI21_0P5)                                                           0.02      1.00              0.02      0.48 r    (48.51,41.46)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n557 (net)                                                            2      1.21
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U419/A1 (SAEDLVT14_OAI21_2)                                                            0.02      1.00      0.00    0.00      0.48 r    (47.73,42.72)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U419/X (SAEDLVT14_OAI21_2)                                                             0.01      1.00              0.01      0.50 f    (47.55,42.72)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n565 (net)                                                            2      0.91
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U427/A1 (SAEDLVT14_AOI21_0P5)                                                          0.01      1.00      0.00    0.00      0.50 f    (46.84,42.08)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U427/X (SAEDLVT14_AOI21_0P5)                                                           0.01      1.00              0.01      0.51 r    (46.74,42.14)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n569 (net)                                                            1      0.51
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10541/A (SAEDLVT14_BUF_ECO_2)                            0.01      1.00      --      0.00      0.51 r    (47.14,42.69)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10541/X (SAEDLVT14_BUF_ECO_2)                            0.01      1.00              0.01      0.52 r    (46.88,42.69)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1875 (net)                                                   2      2.27
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U433/A1 (SAEDLVT14_OAI21_4)                                                            0.01      1.00      0.00    0.00      0.52 r    (45.73,41.47)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U433/X (SAEDLVT14_OAI21_4)                                                             0.01      1.00              0.01      0.53 f    (45.51,41.50)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n577 (net)                                                            2      1.30
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U441/A1 (SAEDLVT14_AOI21_0P5)                                                          0.01      1.00      0.00    0.00      0.53 f    (45.14,40.32)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U441/X (SAEDLVT14_AOI21_0P5)                                                           0.02      1.00              0.02      0.55 r    (45.04,40.26)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n581 (net)                                                            2      1.50
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U447/A1 (SAEDLVT14_OAI21_3)                                                            0.02      1.00      0.00    0.00      0.55 r    (44.92,39.73)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U447/X (SAEDLVT14_OAI21_3)                                                             0.01      1.00              0.02      0.57 f    (45.13,39.70)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n589 (net)                                                            2      1.45
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U455/A1 (SAEDLVT14_AOI21_0P5)                                                          0.01      1.00      0.00    0.00      0.57 f    (45.29,39.12)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U455/X (SAEDLVT14_AOI21_0P5)                                                           0.01      1.00              0.01      0.58 r    (45.39,39.06)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n593 (net)                                                            1      0.50
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10531/A (SAEDLVT14_BUF_ECO_2)                            0.01      1.00      0.00    0.00      0.58 r    (46.25,39.09)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10531/X (SAEDLVT14_BUF_ECO_2)                            0.00      1.00              0.01      0.59 r    (45.99,39.09)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1865 (net)                                                   2      1.65
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U461/A1 (SAEDLVT14_OAI21_4)                                                            0.00      1.00      0.00    0.00      0.59 r    (47.80,39.07)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U461/X (SAEDLVT14_OAI21_4)                                                             0.01      1.00              0.01      0.60 f    (48.02,39.10)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n601 (net)                                                            2      1.29
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U469/A1 (SAEDLVT14_AOI21_0P5)                                                          0.01      1.00      0.00    0.00      0.60 f    (48.55,38.48)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U469/X (SAEDLVT14_AOI21_0P5)                                                           0.01      1.00              0.01      0.62 r    (48.65,38.54)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n605 (net)                                                            1      0.81
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10505/A (SAEDLVT14_BUF_ECO_2)                            0.01      1.00      0.00    0.00      0.62 r    (50.25,39.09)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10505/X (SAEDLVT14_BUF_ECO_2)                            0.01      1.00              0.02      0.63 r    (49.98,39.09)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1839 (net)                                                   2      2.02
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U475/A1 (SAEDLVT14_OAI21_4)                                                            0.01      1.00      0.00    0.00      0.63 r    (49.36,37.87)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U475/X (SAEDLVT14_OAI21_4)                                                             0.01      1.00              0.01      0.64 f    (49.58,37.90)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n613 (net)                                                            2      0.85
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U483/A1 (SAEDLVT14_AOI21_0P5)                                                          0.01      1.00      0.00    0.00      0.64 f    (50.25,37.92)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U483/X (SAEDLVT14_AOI21_0P5)                                                           0.01      1.00              0.01      0.66 r    (50.35,37.86)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n617 (net)                                                            1      0.57
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10545/A (SAEDLVT14_BUF_ECO_2)                            0.01      1.00      0.00    0.00      0.66 r    (51.21,37.89)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10545/X (SAEDLVT14_BUF_ECO_2)                            0.01      1.00              0.01      0.67 r    (50.95,37.89)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1879 (net)                                                   2      1.98
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U489/A1 (SAEDLVT14_OAI21_4)                                                            0.01      1.00      0.00    0.00      0.67 r    (52.10,37.33)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U489/X (SAEDLVT14_OAI21_4)                                                             0.01      1.00              0.01      0.68 f    (52.32,37.30)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n625 (net)                                                            2      1.03
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U497/A1 (SAEDLVT14_AOI21_0P5)                                                          0.01      1.00      0.00    0.00      0.68 f    (52.98,37.28)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U497/X (SAEDLVT14_AOI21_0P5)                                                           0.01      1.00              0.01      0.69 r    (53.09,37.34)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n629 (net)                                                            1      0.41
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10509/A (SAEDLVT14_BUF_ECO_2)                            0.01      1.00      0.00    0.00      0.69 r    (52.98,37.89)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10509/X (SAEDLVT14_BUF_ECO_2)                            0.01      1.00              0.01      0.71 r    (52.72,37.89)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1843 (net)                                                   2      2.10
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U503/A1 (SAEDLVT14_OAI21_4)                                                            0.01      1.00      0.00    0.00      0.71 r    (54.54,37.87)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U503/X (SAEDLVT14_OAI21_4)                                                             0.01      1.00              0.01      0.71 f    (54.76,37.90)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n637 (net)                                                            2      1.23
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U511/A1 (SAEDLVT14_AOI21_0P5)                                                          0.01      1.00      0.00    0.00      0.71 f    (57.05,37.28)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U511/X (SAEDLVT14_AOI21_0P5)                                                           0.02      1.00              0.02      0.73 r    (57.16,37.34)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n641 (net)                                                            1      0.99
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10530/A (SAEDLVT14_BUF_CDC_4)                            0.02      1.00      0.00    0.00      0.73 r    (57.05,37.90)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10530/X (SAEDLVT14_BUF_CDC_4)                            0.00      1.00              0.01      0.75 r    (57.36,38.02)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1864 (net)                                                   2      2.74
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U517/A1 (SAEDLVT14_OAI21_V1_6)                                                         0.00      1.00      0.00    0.00      0.75 r    (58.17,36.16)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U517/X (SAEDLVT14_OAI21_V1_6)                                                          0.02      1.00              0.01      0.75 f    (57.97,36.10)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n649 (net)                                                            2      2.43
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U525/A1 (SAEDLVT14_AOI21_0P5)                                                          0.02      1.00      0.00    0.00      0.76 f    (64.68,33.12)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U525/X (SAEDLVT14_AOI21_0P5)                                                           0.01      1.00              0.01      0.77 r    (64.78,33.06)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n653 (net)                                                            1      0.53
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10538/A (SAEDLVT14_BUF_ECO_2)                            0.01      1.00      0.00    0.00      0.77 r    (65.64,33.09)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10538/X (SAEDLVT14_BUF_ECO_2)                            0.01      1.00              0.01      0.78 r    (65.38,33.09)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1872 (net)                                                   2      1.86
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U531/A1 (SAEDLVT14_OAI21_4)                                                            0.01      1.00      0.00    0.00      0.78 r    (65.12,32.53)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U531/X (SAEDLVT14_OAI21_4)                                                             0.01      1.00              0.01      0.79 f    (65.34,32.50)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n661 (net)                                                            2      1.36
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U539/A1 (SAEDLVT14_AOI21_0P5)                                                          0.01      1.00      0.00    0.00      0.79 f    (66.90,32.48)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U539/X (SAEDLVT14_AOI21_0P5)                                                           0.01      1.00              0.02      0.81 r    (67.00,32.54)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n665 (net)                                                            1      0.94
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10528/A (SAEDLVT14_BUF_ECO_2)                            0.01      1.00      0.00    0.00      0.81 r    (68.01,33.71)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10528/X (SAEDLVT14_BUF_ECO_2)                            0.01      1.00              0.02      0.83 r    (67.74,33.71)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1862 (net)                                                   2      2.21
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U545/A1 (SAEDLVT14_OAI21_4)                                                            0.01      1.00      0.00    0.00      0.83 r    (67.64,33.07)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U545/X (SAEDLVT14_OAI21_4)                                                             0.01      1.00              0.01      0.83 f    (67.86,33.10)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n673 (net)                                                            2      0.92
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U553/A1 (SAEDRVT14_AOI21_0P75)                                                         0.01      1.00      0.00    0.00      0.83 f    (68.30,33.68)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U553/X (SAEDRVT14_AOI21_0P75)                                                          0.01      1.00              0.02      0.85 r    (68.41,33.74)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n677 (net)                                                            1      0.59
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10533/A (SAEDLVT14_BUF_ECO_2)                            0.01      1.00      0.00    0.00      0.85 r    (69.78,33.71)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10533/X (SAEDLVT14_BUF_ECO_2)                            0.00      1.00              0.01      0.87 r    (69.52,33.71)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1867 (net)                                                   1      0.88
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10496/A (SAEDLVT14_BUF_CDC_4)                            0.00      1.00      0.00    0.00      0.87 r    (68.45,33.10)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10496/X (SAEDLVT14_BUF_CDC_4)                            0.00      1.00              0.01      0.88 r    (68.75,33.22)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1830 (net)                                                   2      1.81
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U559/A2 (SAEDLVT14_OAI21_V1_4)                                                         0.00      1.00      0.00    0.00      0.88 r    (69.87,33.16)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U559/X (SAEDLVT14_OAI21_V1_4)                                                          0.01      1.00              0.01      0.88 f    (69.33,33.22)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n685 (net)                                                            2      1.21
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U567/A1 (SAEDLVT14_AOI21_0P75)                                                         0.01      1.00      0.00    0.00      0.88 f    (71.41,32.48)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U567/X (SAEDLVT14_AOI21_0P75)                                                          0.01      1.00              0.01      0.90 r    (71.52,32.54)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n689 (net)                                                            1      0.46
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10503/A (SAEDLVT14_BUF_ECO_2)                            0.01      1.00      0.00    0.00      0.90 r    (71.93,33.09)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10503/X (SAEDLVT14_BUF_ECO_2)                            0.01      1.00              0.01      0.91 r    (71.67,33.09)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1837 (net)                                                   2      2.10
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U573/A2 (SAEDLVT14_OAI21_V1_6)                                                         0.01      1.00      --      0.00      0.91 r    (73.12,33.10)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U573/X (SAEDLVT14_OAI21_V1_6)                                                          0.02      1.00              0.01      0.92 f    (72.84,33.10)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n697 (net)                                                            2      2.53
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ctmTdsLR_2_10200/A (SAEDLVT14_INV_S_6)                               0.02      1.00      0.00    0.00      0.92 f    (72.81,33.82)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ctmTdsLR_2_10200/X (SAEDLVT14_INV_S_6)                               0.00      1.00              0.01      0.92 r    (72.81,33.58)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/tmp_net1681 (net)                                                     1      1.37
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ctmTdsLR_1_10199/A1 (SAEDLVT14_OAI21_4)                              0.00      1.00      0.00    0.00      0.92 r    (71.93,34.27)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ctmTdsLR_1_10199/X (SAEDLVT14_OAI21_4)                               0.01      1.00              0.01      0.93 f    (71.71,34.30)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n699 (net)                                                            1      0.88
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U583/CI (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00      0.00    0.00      0.93 f    (71.99,34.96)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U583/CO (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00              0.02      0.95 f    (72.74,34.93)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n706 (net)                                                            2      1.17
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U591/A1 (SAEDRVT14_AOI21_0P75)                                                         0.01      1.00      0.00    0.00      0.95 f    (70.30,34.32)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U591/X (SAEDRVT14_AOI21_0P75)                                                          0.01      1.00              0.01      0.97 r    (70.20,34.26)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n710 (net)                                                            1      0.45
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10502/A (SAEDLVT14_BUF_ECO_2)                            0.01      1.00      0.00    0.00      0.97 r    (70.60,34.91)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10502/X (SAEDLVT14_BUF_ECO_2)                            0.01      1.00              0.01      0.98 r    (70.33,34.91)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1836 (net)                                                   2      1.96
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U597/A2 (SAEDLVT14_OAI21_V1_4)                                                         0.01      1.00      0.00    0.00      0.98 r    (69.10,34.84)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U597/X (SAEDLVT14_OAI21_V1_4)                                                          0.01      1.00              0.01      0.99 f    (69.65,34.78)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n718 (net)                                                            2      1.53
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U605/A1 (SAEDRVT14_AOI21_0P75)                                                         0.01      1.00      0.00    0.00      0.99 f    (70.30,37.28)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U605/X (SAEDRVT14_AOI21_0P75)                                                          0.02      1.00              0.02      1.02 r    (70.41,37.34)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n722 (net)                                                            1      0.92
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10552/A (SAEDLVT14_BUF_ECO_2)                            0.02      1.00      0.00    0.00      1.02 r    (71.12,37.89)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10552/X (SAEDLVT14_BUF_ECO_2)                            0.00      1.00              0.02      1.03 r    (70.85,37.89)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1886 (net)                                                   1      0.89
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10551/A (SAEDLVT14_BUF_CDC_4)                            0.00      1.00      0.00    0.00      1.03 r    (71.34,37.90)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10551/X (SAEDLVT14_BUF_CDC_4)                            0.00      1.00              0.01      1.04 r    (71.64,38.02)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1885 (net)                                                   1      1.35
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10550/A (SAEDLVT14_BUF_CDC_4)                            0.00      1.00      0.00    0.00      1.04 r    (70.67,38.50)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10550/X (SAEDLVT14_BUF_CDC_4)                            0.00      1.00              0.01      1.05 r    (70.97,38.38)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1884 (net)                                                   1      0.76
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10544/A (SAEDLVT14_BUF_CDC_4)                            0.00      1.00      --      0.00      1.05 r    (71.34,38.50)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10544/X (SAEDLVT14_BUF_CDC_4)                            0.00      1.00              0.01      1.06 r    (71.64,38.38)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1878 (net)                                                   1      1.06
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10539/A (SAEDLVT14_BUF_CDC_4)                            0.00      1.00      0.00    0.00      1.06 r    (72.00,37.90)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10539/X (SAEDLVT14_BUF_CDC_4)                            0.00      1.00              0.01      1.06 r    (72.31,38.02)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1873 (net)                                                   1      1.72
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10508/A (SAEDLVT14_BUF_CDC_4)                            0.00      1.00      0.00    0.00      1.07 r    (70.60,36.10)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10508/X (SAEDLVT14_BUF_CDC_4)                            0.00      1.00              0.01      1.07 r    (70.90,35.98)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1842 (net)                                                   2      2.06
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U611/A1 (SAEDLVT14_OAI21_4)                                                            0.00      1.00      0.00    0.00      1.07 r    (72.67,36.67)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U611/X (SAEDLVT14_OAI21_4)                                                             0.01      1.00              0.01      1.08 f    (72.89,36.70)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n730 (net)                                                            2      1.06
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U619/A1 (SAEDRVT14_AOI21_0P75)                                                         0.01      1.00      0.00    0.00      1.08 f    (73.56,36.72)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U619/X (SAEDRVT14_AOI21_0P75)                                                          0.02      1.00              0.02      1.10 r    (73.66,36.66)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n734 (net)                                                            1      0.69
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10497/A (SAEDLVT14_BUF_ECO_2)                            0.02      1.00      0.00    0.00      1.10 r    (75.04,36.69)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10497/X (SAEDLVT14_BUF_ECO_2)                            0.01      1.00              0.02      1.12 r    (74.77,36.69)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1831 (net)                                                   2      1.92
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U625/A1 (SAEDLVT14_OAI21_4)                                                            0.01      1.00      0.00    0.00      1.12 r    (73.63,37.33)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U625/X (SAEDLVT14_OAI21_4)                                                             0.01      1.00              0.01      1.13 f    (73.85,37.30)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n742 (net)                                                            2      1.05
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U633/A1 (SAEDLVT14_AOI21_0P75)                                                         0.01      1.00      0.00    0.00      1.13 f    (73.70,39.12)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U633/X (SAEDLVT14_AOI21_0P75)                                                          0.01      1.00              0.01      1.14 r    (73.60,39.06)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n746 (net)                                                            1      0.68
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10504/A (SAEDLVT14_BUF_ECO_2)                            0.01      1.00      0.00    0.00      1.14 r    (74.59,39.09)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10504/X (SAEDLVT14_BUF_ECO_2)                            0.01      1.00              0.01      1.16 r    (74.33,39.09)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1838 (net)                                                   2      2.13
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U639/A2 (SAEDLVT14_OAI21_V1_4)                                                         0.01      1.00      0.00    0.00      1.16 r    (72.66,39.64)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U639/X (SAEDLVT14_OAI21_V1_4)                                                          0.01      1.00              0.01      1.17 f    (73.20,39.58)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n754 (net)                                                            2      1.54
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U647/A1 (SAEDRVT14_AOI21_0P75)                                                         0.01      1.00      0.00    0.00      1.17 f    (71.48,39.12)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U647/X (SAEDRVT14_AOI21_0P75)                                                          0.01      1.00              0.02      1.19 r    (71.38,39.06)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n758 (net)                                                            1      0.58
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10498/A (SAEDLVT14_BUF_ECO_2)                            0.01      1.00      0.00    0.00      1.19 r    (72.45,39.09)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10498/X (SAEDLVT14_BUF_ECO_2)                            0.01      1.00              0.02      1.20 r    (72.18,39.09)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1832 (net)                                                   2      2.26
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U653/A2 (SAEDLVT14_OAI21_V1_4)                                                         0.01      1.00      0.00    0.00      1.20 r    (69.92,39.16)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U653/X (SAEDLVT14_OAI21_V1_4)                                                          0.01      1.00              0.01      1.21 f    (70.46,39.22)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n766 (net)                                                            2      1.06
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U661/A1 (SAEDLVT14_AOI21_0P75)                                                         0.01      1.00      0.00    0.00      1.21 f    (71.12,39.68)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U661/X (SAEDLVT14_AOI21_0P75)                                                          0.01      1.00              0.01      1.23 r    (71.22,39.74)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n770 (net)                                                            1      0.48
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10495/A (SAEDLVT14_BUF_ECO_2)                            0.01      1.00      0.00    0.00      1.23 r    (71.71,40.29)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10495/X (SAEDLVT14_BUF_ECO_2)                            0.01      1.00              0.01      1.24 r    (71.44,40.29)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1829 (net)                                                   2      2.00
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U667/A1 (SAEDLVT14_OAI21_4)                                                            0.01      1.00      0.00    0.00      1.24 r    (70.60,41.47)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U667/X (SAEDLVT14_OAI21_4)                                                             0.01      1.00              0.01      1.25 f    (70.38,41.50)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n778 (net)                                                            2      1.37
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U675/A1 (SAEDLVT14_AOI21_0P75)                                                         0.01      1.00      0.00    0.00      1.25 f    (70.01,42.08)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U675/X (SAEDLVT14_AOI21_0P75)                                                          0.01      1.00              0.01      1.26 r    (69.90,42.14)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n782 (net)                                                            1      0.63
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10546/A (SAEDLVT14_BUF_ECO_1)                            0.01      1.00      0.00    0.00      1.26 r    (71.12,42.69)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10546/X (SAEDLVT14_BUF_ECO_1)                            0.00      1.00              0.01      1.28 r    (70.85,42.69)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1880 (net)                                                   1      0.85
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10532/A (SAEDLVT14_BUF_CDC_4)                            0.00      1.00      --      0.00      1.28 r    (70.08,43.30)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10532/X (SAEDLVT14_BUF_CDC_4)                            0.00      1.00              0.01      1.28 r    (70.38,43.18)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1866 (net)                                                   1      1.01
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10511/A (SAEDLVT14_BUF_CDC_4)                            0.00      1.00      0.00    0.00      1.28 r    (70.30,42.10)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10511/X (SAEDLVT14_BUF_CDC_4)                            0.00      1.00              0.01      1.29 r    (70.60,41.98)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1845 (net)                                                   2      2.30
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U681/A1 (SAEDLVT14_OAI21_V1_4)                                                         0.00      1.00      0.00    0.00      1.29 r    (68.49,42.10)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U681/X (SAEDLVT14_OAI21_V1_4)                                                          0.01      1.00              0.01      1.30 f    (67.92,41.98)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n790 (net)                                                            2      1.15
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U689/A1 (SAEDLVT14_AOI21_0P75)                                                         0.01      1.00      --      0.00      1.30 f    (68.53,40.32)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U689/X (SAEDLVT14_AOI21_0P75)                                                          0.01      1.00              0.01      1.31 r    (68.63,40.26)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n794 (net)                                                            1      0.55
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_gre_d_BUF_36_inst_10471/A (SAEDLVT14_BUF_ECO_2)                      0.01      1.00      0.00    0.00      1.31 r    (69.56,40.29)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_gre_d_BUF_36_inst_10471/X (SAEDLVT14_BUF_ECO_2)                      0.01      1.00              0.01      1.33 r    (69.30,40.29)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_gre_BUF_36_3 (net)                                  2      2.26
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U695/A1 (SAEDLVT14_OAI21_4)                                                            0.01      1.00      0.00    0.00      1.33 r    (67.86,39.07)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U695/X (SAEDLVT14_OAI21_4)                                                             0.01      1.00              0.01      1.34 f    (68.08,39.10)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n802 (net)                                                            2      1.54
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U703/A1 (SAEDLVT14_AOI21_0P75)                                                         0.01      1.00      0.00    0.00      1.34 f    (68.45,38.48)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U703/X (SAEDLVT14_AOI21_0P75)                                                          0.01      1.00              0.01      1.35 r    (68.56,38.54)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n806 (net)                                                            1      0.70
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U707/A1 (SAEDLVT14_EN2_1)                                                              0.01      1.00      0.00    0.00      1.35 r    (68.13,37.96)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U707/X (SAEDLVT14_EN2_1)                                                               0.01      1.00              0.02      1.38 f    (68.38,37.90)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/O1[63] (net)                                                          1      1.32
+  fpu_add_frac_dp/clock_opt_cts_opt_ropt_d_inst_10510/A (SAEDLVT14_BUF_8)                                                    0.01      1.00      0.00    0.00      1.38 f    (69.56,37.89)
+  fpu_add_frac_dp/clock_opt_cts_opt_ropt_d_inst_10510/X (SAEDLVT14_BUF_8)                                                    0.01      1.00              0.01      1.39 f    (70.02,38.02)
+  fpu_add_frac_dp/a3stg_inc_exp_inv (net)                                                                   2      7.37
+  fpu_add_frac_dp/HFSINV_335_229/A (SAEDLVT14_INV_S_12)                                                                      0.01      1.00      0.00    0.00      1.39 f    (72.96,67.42)
+  fpu_add_frac_dp/HFSINV_335_229/X (SAEDLVT14_INV_S_12)                                                                      0.00      1.00              0.00      1.39 r    (72.97,67.18)
+  fpu_add_frac_dp/HFSNET_11 (net)                                                                           4      4.73
+  fpu_add_frac_dp/U1382/A (SAEDLVT14_ND3B_4)                                                                                 0.00      1.00      0.00    0.00      1.39 r    (72.97,68.48)
+  fpu_add_frac_dp/U1382/X (SAEDLVT14_ND3B_4)                                                                                 0.00      1.00              0.02      1.41 r    (74.74,68.38)
+  fpu_add_frac_dp/n3485 (net)                                                                               1      1.51
+  fpu_add_frac_dp/clock_opt_cts_opt_ropt_d_inst_10519/A (SAEDLVT14_BUF_8)                                                    0.00      1.00      0.00    0.00      1.41 r    (74.89,69.09)
+  fpu_add_frac_dp/clock_opt_cts_opt_ropt_d_inst_10519/X (SAEDLVT14_BUF_8)                                                    0.00      1.00              0.01      1.42 r    (75.35,69.22)
+  fpu_add_frac_dp/ropt_net_1853 (net)                                                                       2      2.21
+  fpu_add_frac_dp/U1383/A1 (SAEDLVT14_OR3_4)                                                                                 0.00      1.00      0.00    0.00      1.42 r    (71.46,69.70)
+  fpu_add_frac_dp/U1383/X (SAEDLVT14_OR3_4)                                                                                  0.01      1.00              0.01      1.43 r    (71.15,69.71)
+  fpu_add_frac_dp/a4stg_rnd_frac_pre1_in[63] (net)                                                          1      2.30
+  fpu_add_frac_dp/clock_opt_cts_opt_ropt_d_inst_10540/A (SAEDLVT14_BUF_20)                                                   0.01      1.00      0.00    0.00      1.43 r    (71.41,69.04)
+  fpu_add_frac_dp/clock_opt_cts_opt_ropt_d_inst_10540/X (SAEDLVT14_BUF_20)                                                   0.00      1.00              0.01      1.44 r    (72.24,69.22)
+  fpu_add_frac_dp/ropt_net_1874 (net)                                                                       2     13.18
+  fpu_add_frac_dp/HFSINV_3429_4756/A (SAEDLVT14_INV_S_20)                                                                    0.00      1.00      0.00    0.00      1.44 r    (70.82,67.78)
+  fpu_add_frac_dp/HFSINV_3429_4756/X (SAEDLVT14_INV_S_20)                                                                    0.01      1.00              0.01      1.45 f    (70.81,68.02)
+  fpu_add_frac_dp/HFSNET_350 (net)                                                                         36     24.72
+  fpu_add_frac_dp/U1389/B (SAEDLVT14_AN2B_MM_4)                                                                              0.01      1.00      0.00    0.00      1.45 f    (67.27,44.50)
+  fpu_add_frac_dp/U1389/X (SAEDLVT14_AN2B_MM_4)                                                                              0.00      1.00              0.01      1.47 f    (66.97,44.50)
+  fpu_add_frac_dp/a4stg_rnd_frac_pre1_in[7] (net)                                                           1      0.81
+  fpu_add_frac_dp/i_a4stg_rnd_frac_pre1/U8/B (SAEDLVT14_AN2B_MM_4)                                                           0.00      1.00      0.00    0.00      1.47 f    (64.53,43.30)
+  fpu_add_frac_dp/i_a4stg_rnd_frac_pre1/U8/X (SAEDLVT14_AN2B_MM_4)                                                           0.00      1.00              0.01      1.48 f    (64.23,43.30)
+  fpu_add_frac_dp/i_a4stg_rnd_frac_pre1/N10 (net)                                                           1      0.49
+  fpu_add_frac_dp/i_a4stg_rnd_frac_pre1/q_reg_7_/D (SAEDRVT14_FSDPQ_V2LP_1)                                                  0.00      1.00      0.00    0.00      1.48 f    (63.35,44.49)     s, n
+  data arrival time                                                                                                                                                1.48
+
+  clock rclk (rise edge)                                                                                                                                 1.67      1.67
+  clock network delay (propagated)                                                                                                                       0.14      1.80
+  fpu_add_frac_dp/i_a4stg_rnd_frac_pre1/q_reg_7_/CK (SAEDRVT14_FSDPQ_V2LP_1)                                                 0.05      1.00      0.00    0.00      1.80 r    (64.54,44.50)     s, n
+  library setup time                                                                                                                   1.00             -0.02      1.79
+  data required time                                                                                                                                               1.79
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                                                                               1.79
+  data arrival time                                                                                                                                               -1.48
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                                                                      0.31
+
+
+
+  Startpoint: add_dest_rdy (input port clocked by rclk)
+  Endpoint: fpu_add_frac_dp/i_a3stg_frac2/q_reg_29_ (rising edge-triggered flip-flop clocked by rclk)
+  Mode: turbo_mode
+  Corner: ss0p6vm40c
+  Scenario: turbo_mode::ss0p6vm40c
+  Path Group: **in2reg_default**
+  Path Type: max
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                                                                                  Fanout    Cap      Trans     Derate   Delta     Incr      Path          Location       Attributes
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  clock rclk (rise edge)                                                                                                                                 0.00      0.00
+  clock network delay (propagated)                                                                                                                       0.13      0.13
+  input external delay                                                                                                                                   0.50      0.63 r
+  add_dest_rdy (in)                                                                                                          0.00      1.00              0.00      0.63 r    (0.13,4.48)
+  add_dest_rdy (net)                                                                                        1      1.93
+  eco_cell_154/A (SAEDRVT14_BUF_20)                                                                                          0.00      1.00      --      0.00      0.63 r    (4.51,4.96)
+  eco_cell_154/X (SAEDRVT14_BUF_20)                                                                                          0.00      1.00              0.01      0.64 r    (5.34,4.78)
+  eco_net_154 (net)                                                                                         1      5.72
+  fpu_add_ctl/U3/A (SAEDRVT14_AN2B_MM_6)                                                                                     0.00      1.00      0.00    0.00      0.64 r    (32.64,59.50)
+  fpu_add_ctl/U3/X (SAEDRVT14_AN2B_MM_6)                                                                                     0.04      1.00              0.05      0.69 f    (33.38,59.62)
+  fpu_add_ctl/HFSNET_48 (net)                                                                              40     36.77
+  fpu_add_ctl/HFSINV_16090_4803/A (SAEDRVT14_INV_2)                                                                          0.04      1.00      0.00    0.00      0.69 f    (31.60,59.49)
+  fpu_add_ctl/HFSINV_16090_4803/X (SAEDRVT14_INV_2)                                                                          0.06      1.00              0.07      0.76 r    (31.53,59.49)
+  fpu_add_ctl/HFSNET_29 (net)                                                                              28     21.76
+  fpu_add_ctl/HFSBUF_2043_4801/A (SAEDRVT14_DEL_R2V1_2)                                                                      0.06      1.00      0.00    0.00      0.76 r    (34.97,75.70)
+  fpu_add_ctl/HFSBUF_2043_4801/X (SAEDRVT14_DEL_R2V1_2)                                                                      0.06      1.00              0.10      0.86 r    (35.23,75.70)
+  fpu_add_ctl/HFSNET_5 (net)                                                                               29     18.67
+  fpu_add_ctl/U474/A2 (SAEDRVT14_AN2_MM_1)                                                                                   0.06      1.00      0.00    0.00      0.86 r    (42.05,78.64)
+  fpu_add_ctl/U474/X (SAEDRVT14_AN2_MM_1)                                                                                    0.06      1.00              0.08      0.94 r    (42.33,78.70)
+  fpu_add_ctl/a2stg_shr_frac2_shr_int (net)                                                                 5     11.28
+  fpu_add_frac_dp/U2096/A1 (SAEDRVT14_ND2_CDC_4)                                                                             0.06      1.00      0.01    0.01      0.95 r    (65.21,15.75)
+  fpu_add_frac_dp/U2096/X (SAEDRVT14_ND2_CDC_4)                                                                              0.03      1.00              0.04      0.99 f    (65.19,15.58)
+  fpu_add_frac_dp/n2461 (net)                                                                               7      6.15
+  fpu_add_frac_dp/clock_opt_cts_opt_gre_mt_inst_10461/A (SAEDRVT14_DEL_R2V2_1)                                               0.03      1.00      0.00    0.00      1.00 f    (62.23,16.32)
+  fpu_add_frac_dp/clock_opt_cts_opt_gre_mt_inst_10461/X (SAEDRVT14_DEL_R2V2_1)                                               0.08      1.00              0.10      1.10 f    (62.53,16.29)
+  fpu_add_frac_dp/gre_net_1800 (net)                                                                       13      7.10
+  fpu_add_frac_dp/ctmTdsLR_1_2090/B1 (SAEDRVT14_OAI22_0P5)                                                                   0.08      1.00      0.01    0.01      1.11 f    (55.06,19.86)
+  fpu_add_frac_dp/ctmTdsLR_1_2090/X (SAEDRVT14_OAI22_0P5)                                                                    0.04      1.00              0.05      1.16 r    (54.95,19.91)
+  fpu_add_frac_dp/tmp_net469 (net)                                                                          1      0.66
+  fpu_add_frac_dp/ctmTdsLR_2_2091/A2 (SAEDRVT14_NR2_MM_0P5)                                                                  0.04      1.00      0.01    0.01      1.18 r    (55.28,19.33)
+  fpu_add_frac_dp/ctmTdsLR_2_2091/X (SAEDRVT14_NR2_MM_0P5)                                                                   0.02      1.00              0.03      1.20 f    (55.39,19.30)
+  fpu_add_frac_dp/n1913 (net)                                                                               1      0.60
+  fpu_add_frac_dp/clock_opt_cts_opt_ctmTdsLR_1_10365/B2 (SAEDRVT14_OAI211_0P5)                                               0.02      1.00      0.00    0.00      1.21 f    (55.35,18.69)
+  fpu_add_frac_dp/clock_opt_cts_opt_ctmTdsLR_1_10365/X (SAEDRVT14_OAI211_0P5)                                                0.01      1.00              0.04      1.25 r    (54.91,18.70)
+  fpu_add_frac_dp/tmp_net1666 (net)                                                                         1      1.04
+  fpu_add_frac_dp/clock_opt_cts_opt_ctmTdsLR_1_10168/A1 (SAEDRVT14_EO2_0P5)                                                  0.01      1.00      0.00    0.00      1.25 r    (54.10,23.44)
+  fpu_add_frac_dp/clock_opt_cts_opt_ctmTdsLR_1_10168/X (SAEDRVT14_EO2_0P5)                                                   0.01      1.00              0.03      1.28 f    (53.87,23.49)
+  fpu_add_frac_dp/a3stg_frac2_in[29] (net)                                                                  1      0.50
+  fpu_add_frac_dp/i_a3stg_frac2/U65/A (SAEDRVT14_INV_S_0P5)                                                                  0.01      1.00      0.00    0.00      1.28 f    (53.36,25.31)
+  fpu_add_frac_dp/i_a3stg_frac2/U65/X (SAEDRVT14_INV_S_0P5)                                                                  0.01      1.00              0.01      1.29 r    (53.28,25.31)
+  fpu_add_frac_dp/i_a3stg_frac2/n96 (net)                                                                   1      0.60
+  fpu_add_frac_dp/i_a3stg_frac2/U66/A1 (SAEDRVT14_NR2_MM_0P5)                                                                0.01      1.00      0.00    0.00      1.30 r    (52.10,25.86)
+  fpu_add_frac_dp/i_a3stg_frac2/U66/X (SAEDRVT14_NR2_MM_0P5)                                                                 0.02      1.00              0.01      1.31 f    (52.14,25.90)
+  fpu_add_frac_dp/i_a3stg_frac2/N32 (net)                                                                   1      0.56
+  fpu_add_frac_dp/i_a3stg_frac2/q_reg_29_/D (SAEDRVT14_FSDPQ_V2LP_1)                                                         0.02      1.00      0.00    0.00      1.31 f    (51.43,27.11)     s, n
+  data arrival time                                                                                                                                                1.31
+
+  clock rclk (rise edge)                                                                                                                                 1.33      1.33
+  clock network delay (propagated)                                                                                                                       0.05      1.38
+  fpu_add_frac_dp/i_a3stg_frac2/q_reg_29_/CK (SAEDRVT14_FSDPQ_V2LP_1)                                                        0.02      1.00      0.00    0.00      1.38 r    (52.62,27.10)     s, n
+  library setup time                                                                                                                   1.00             -0.03      1.34
+  data required time                                                                                                                                               1.34
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                                                                               1.34
+  data arrival time                                                                                                                                               -1.31
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                                                                      0.03
+
+
+
+  Startpoint: fpu_add_ctl/i_a1stg_op/q_reg_2_ (rising edge-triggered flip-flop clocked by rclk)
+  Endpoint: a1stg_step (output port clocked by rclk)
+  Mode: turbo_mode
+  Corner: ss0p6vm40c
+  Scenario: turbo_mode::ss0p6vm40c
+  Path Group: **reg2out_default**
+  Path Type: max
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                                                                                  Fanout    Cap      Trans     Derate   Delta     Incr      Path          Location       Attributes
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  clock rclk (rise edge)                                                                                                                                 0.00      0.00
+  clock network delay (propagated)                                                                                                                       0.10      0.10
+
+  fpu_add_ctl/i_a1stg_op/q_reg_2_/CK (SAEDRVT14_FSDPQ_V2LP_1)                                                                0.02      1.00              0.00      0.10 r    (12.00,87.10)     s, n
+  fpu_add_ctl/i_a1stg_op/q_reg_2_/Q (SAEDRVT14_FSDPQ_V2LP_1)                                                                 0.04      1.00              0.07      0.17 r    (12.06,87.09)     s, n
+  fpu_add_ctl/i_a1stg_op/q[2] (net)                                                                         6      6.81
+  fpu_add_ctl/U12/A (SAEDRVT14_INV_0P5)                                                                                      0.04      1.00      0.00    0.00      0.17 r    (25.46,77.49)
+  fpu_add_ctl/U12/X (SAEDRVT14_INV_0P5)                                                                                      0.06      1.00              0.07      0.23 f    (25.53,77.49)
+  fpu_add_ctl/n258 (net)                                                                                    5      5.18
+  fpu_add_ctl/U13/A1 (SAEDRVT14_ND2_MM_0P5)                                                                                  0.06      1.00      0.01    0.01      0.24 f    (25.38,81.63)
+  fpu_add_ctl/U13/X (SAEDRVT14_ND2_MM_0P5)                                                                                   0.03      1.00              0.05      0.30 r    (25.31,81.66)
+  fpu_add_ctl/n194 (net)                                                                                    3      2.08
+  fpu_add_ctl/U14/A3 (SAEDRVT14_AN3_0P5)                                                                                     0.03      1.00      0.01    0.01      0.30 r    (23.62,82.18)
+  fpu_add_ctl/U14/X (SAEDRVT14_AN3_0P5)                                                                                      0.01      1.00              0.05      0.35 r    (23.24,82.29)
+  fpu_add_ctl/n192 (net)                                                                                    2      1.22
+  fpu_add_ctl/U15/A (SAEDRVT14_ND2B_0P75)                                                                                    0.01      1.00      0.00    0.00      0.35 r    (24.94,82.90)
+  fpu_add_ctl/U15/X (SAEDRVT14_ND2B_0P75)                                                                                    0.07      1.00              0.08      0.43 r    (25.70,82.96)
+  fpu_add_ctl/n205 (net)                                                                                    8      4.63
+  fpu_add_ctl/U16/A (SAEDRVT14_INV_0P5)                                                                                      0.07      1.00      0.02    0.02      0.45 r    (26.49,82.91)
+  fpu_add_ctl/U16/X (SAEDRVT14_INV_0P5)                                                                                      0.04      1.00              0.06      0.51 f    (26.57,82.91)
+  fpu_add_ctl/n206 (net)                                                                                    5      2.65
+  fpu_add_ctl/U17/A1 (SAEDRVT14_OR2_MM_0P75)                                                                                 0.04      1.00      0.01    0.01      0.52 f    (24.94,78.10)
+  fpu_add_ctl/U17/X (SAEDRVT14_OR2_MM_0P75)                                                                                  0.05      1.00              0.07      0.59 f    (24.72,78.11)
+  fpu_add_ctl/a1stg_step (net)                                                                              7      7.38
+  HFSINV_2704_4708/A (SAEDRVT14_INV_S_3)                                                                                     0.06      1.00      0.01    0.01      0.59 f    (24.12,78.22)
+  HFSINV_2704_4708/X (SAEDRVT14_INV_S_3)                                                                                     0.07      1.00              0.08      0.67 r    (24.12,77.98)
+  HFSNET_73 (net)                                                                                          36     35.10
+  eco_cell_160/A (SAEDRVT14_BUF_20)                                                                                          0.07      1.00      0.01    0.01      0.68 r    (93.53,94.24)
+  eco_cell_160/X (SAEDRVT14_BUF_20)                                                                                          0.01      1.00              0.04      0.72 r    (94.37,94.42)
+  a1stg_step (net)                                                                                          6     13.48
+  a1stg_step (out)                                                                                                           0.01      1.00      0.00    0.00      0.72 r    (95.32,96.67)
+  data arrival time                                                                                                                                                0.72
+
+  clock rclk (rise edge)                                                                                                                                 1.33      1.33
+  clock network delay (propagated)                                                                                                                       0.16      1.49
+  output external delay                                                                                                                                 -0.50      0.99
+  data required time                                                                                                                                               0.99
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                                                                               0.99
+  data arrival time                                                                                                                                               -0.72
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                                                                      0.26
+
+
+
+  Startpoint: add_dest_rdy (input port clocked by rclk)
+  Endpoint: add_id_out_in[9] (output port clocked by rclk)
+  Mode: turbo_mode
+  Corner: ss0p6vm40c
+  Scenario: turbo_mode::ss0p6vm40c
+  Path Group: **in2out_default**
+  Path Type: max
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                                                                                  Fanout    Cap      Trans     Derate   Delta     Incr      Path          Location       Attributes
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  clock rclk (rise edge)                                                                                                                                 0.00      0.00
+  clock network delay (propagated)                                                                                                                       0.13      0.13
+  input external delay                                                                                                                                   0.50      0.63 f
+  add_dest_rdy (in)                                                                                                          0.00      1.00              0.00      0.63 f    (0.13,4.48)
+  add_dest_rdy (net)                                                                                        1      1.94
+  eco_cell_154/A (SAEDRVT14_BUF_20)                                                                                          0.00      1.00      --      0.00      0.63 f    (4.51,4.96)
+  eco_cell_154/X (SAEDRVT14_BUF_20)                                                                                          0.00      1.00              0.01      0.64 f    (5.34,4.78)
+  eco_net_154 (net)                                                                                         1      5.72
+  fpu_add_ctl/U3/A (SAEDRVT14_AN2B_MM_6)                                                                                     0.00      1.00      0.00    0.00      0.64 f    (32.64,59.50)
+  fpu_add_ctl/U3/X (SAEDRVT14_AN2B_MM_6)                                                                                     0.04      1.00              0.05      0.69 r    (33.38,59.62)
+  fpu_add_ctl/HFSNET_48 (net)                                                                              40     36.00
+  fpu_add_ctl/HFSBUF_15943_4805/A (SAEDRVT14_BUF_6)                                                                          0.04      1.00      0.00    0.00      0.69 r    (33.08,61.31)
+  fpu_add_ctl/HFSBUF_15943_4805/X (SAEDRVT14_BUF_6)                                                                          0.03      1.00              0.05      0.74 r    (32.70,61.18)
+  fpu_add_ctl/HFSNET_31 (net)                                                                              34     27.01
+  fpu_add_ctl/HFSBUF_993_4804/A (SAEDRVT14_BUF_1P5)                                                                          0.03      1.00      0.00    0.00      0.74 r    (38.41,84.10)
+  fpu_add_ctl/HFSBUF_993_4804/X (SAEDRVT14_BUF_1P5)                                                                          0.04      1.00              0.05      0.79 r    (38.26,84.11)
+  fpu_add_ctl/a6stg_step (net)                                                                             16     11.25
+  fpu_add_ctl/U362/A2 (SAEDRVT14_NR2_3)                                                                                      0.04      1.00      0.00    0.00      0.80 r    (48.99,91.32)
+  fpu_add_ctl/U362/X (SAEDRVT14_NR2_3)                                                                                       0.01      1.00              0.05      0.85 f    (49.65,91.31)
+  fpu_add_ctl/n210 (net)                                                                                   10      6.35
+  fpu_add_ctl/U364/B2 (SAEDRVT14_AO222_1)                                                                                    0.01      1.00      0.00    0.00      0.85 f    (47.66,91.29)
+  fpu_add_ctl/U364/X (SAEDRVT14_AO222_1)                                                                                     0.04      1.00              0.08      0.93 f    (48.32,91.31)
+  fpu_add_ctl/add_id_out_in[9] (net)                                                                        2      6.95
+  eco_cell_162/A (SAEDRVT14_BUF_20)                                                                                          0.04      1.00      0.02    0.02      0.95 f    (93.53,93.04)
+  eco_cell_162/X (SAEDRVT14_BUF_20)                                                                                          0.00      1.00              0.03      0.98 f    (94.37,93.22)
+  add_id_out_in[9] (net)                                                                                    1      0.30
+  add_id_out_in[9] (out)                                                                                                     0.00      1.00      0.00    0.00      0.98 f    (93.52,96.67)
+  data arrival time                                                                                                                                                0.98
+
+  clock rclk (rise edge)                                                                                                                                 1.33      1.33
+  clock network delay (propagated)                                                                                                                       0.16      1.49
+  output external delay                                                                                                                                 -0.50      0.99
+  data required time                                                                                                                                               0.99
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                                                                               0.99
+  data arrival time                                                                                                                                               -0.98
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                                                                      0.01
+
+
+
+  Startpoint: fpu_add_frac_dp/i_astg_xtra_regs/q_reg_0_ (rising edge-triggered flip-flop clocked by rclk)
+  Endpoint: fpu_add_frac_dp/i_a4stg_rnd_frac_pre1/q_reg_7_ (rising edge-triggered flip-flop clocked by rclk)
+  Mode: turbo_mode
+  Corner: ss0p6vm40c
+  Scenario: turbo_mode::ss0p6vm40c
+  Path Group: rclk
+  Path Type: max
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                                                                                  Fanout    Cap      Trans     Derate   Delta     Incr      Path          Location       Attributes
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  clock rclk (rise edge)                                                                                                                                 0.00      0.00
+  clock network delay (propagated)                                                                                                                       0.08      0.08
+
+  fpu_add_frac_dp/i_astg_xtra_regs/q_reg_0_/CK (SAEDLVT14_FSDPQ_V2LP_1)                                                      0.01      1.00              0.00      0.08 r    (46.92,49.30)     s, n
+  fpu_add_frac_dp/i_astg_xtra_regs/q_reg_0_/Q (SAEDLVT14_FSDPQ_V2LP_1)                                                       0.01      1.00              0.03      0.11 f    (46.99,49.31)     s, n
+  fpu_add_frac_dp/i_astg_xtra_regs/q[0] (net)                                                               1      0.92
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ZBUF_2_inst_5423/A (SAEDLVT14_BUF_CDC_4)                                               0.01      1.00      0.00    0.00      0.11 f    (47.80,48.10)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ZBUF_2_inst_5423/X (SAEDLVT14_BUF_CDC_4)                                               0.00      1.00              0.01      0.13 f    (48.11,47.98)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ZBUF_2_0 (net)                                                        1      3.50
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U356/A (SAEDLVT14_ADDF_V1_2)                                                           0.00      1.00      0.00    0.00      0.13 f    (59.96,29.38)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U356/CO (SAEDLVT14_ADDF_V1_2)                                                          0.01      1.00              0.02      0.15 f    (60.98,29.50)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n503 (net)                                                            1      1.19
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U357/CI (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00      0.00    0.00      0.15 f    (63.93,28.96)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U357/CO (SAEDLVT14_ADDF_V2_2)                                                          0.00      1.00              0.02      0.17 f    (64.68,28.93)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n504 (net)                                                            1      0.86
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U358/CI (SAEDLVT14_ADDF_V2_2)                                                          0.00      1.00      0.00    0.00      0.17 f    (63.93,30.16)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U358/CO (SAEDLVT14_ADDF_V2_2)                                                          0.00      1.00              0.02      0.18 f    (64.68,30.12)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n505 (net)                                                            1      0.77
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U359/CI (SAEDLVT14_ADDF_V2_2)                                                          0.00      1.00      --      0.00      0.18 f    (65.18,30.64)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U359/CO (SAEDLVT14_ADDF_V2_2)                                                          0.00      1.00              0.02      0.20 f    (65.94,30.68)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n506 (net)                                                            1      0.77
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U360/CI (SAEDLVT14_ADDF_V2_2)                                                          0.00      1.00      0.00    0.00      0.20 f    (66.07,29.44)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U360/CO (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00              0.02      0.21 f    (66.82,29.48)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n507 (net)                                                            1      1.01
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U361/CI (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00      0.00    0.00      0.21 f    (68.02,28.96)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U361/CO (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00              0.02      0.23 f    (67.27,28.93)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n508 (net)                                                            1      1.07
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U362/CI (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00      0.00    0.00      0.23 f    (66.02,27.76)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U362/CO (SAEDLVT14_ADDF_V2_2)                                                          0.00      1.00              0.02      0.25 f    (65.27,27.73)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n509 (net)                                                            1      0.76
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U363/CI (SAEDLVT14_ADDF_V2_2)                                                          0.00      1.00      0.00    0.00      0.25 f    (65.80,28.96)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U363/CO (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00              0.02      0.26 f    (65.05,28.93)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n510 (net)                                                            1      1.02
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U364/CI (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00      0.00    0.00      0.26 f    (63.80,27.76)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U364/CO (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00              0.02      0.28 f    (63.05,27.73)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n511 (net)                                                            1      0.93
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U365/CI (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00      0.00    0.00      0.28 f    (61.58,27.76)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U365/CO (SAEDLVT14_ADDF_V2_2)                                                          0.00      1.00              0.02      0.30 f    (60.83,27.73)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n512 (net)                                                            1      0.77
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U366/CI (SAEDLVT14_ADDF_V2_2)                                                          0.00      1.00      0.00    0.00      0.30 f    (60.77,27.04)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U366/CO (SAEDLVT14_ADDF_V2_2)                                                          0.00      1.00              0.02      0.31 f    (60.02,27.08)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n513 (net)                                                            1      0.79
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U367/CI (SAEDLVT14_ADDF_V2_2)                                                          0.00      1.00      0.00    0.00      0.31 f    (59.58,28.24)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U367/CO (SAEDLVT14_ADDF_V2_2)                                                          0.00      1.00              0.02      0.33 f    (58.83,28.28)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n514 (net)                                                            1      0.84
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U368/CI (SAEDLVT14_ADDF_V2_2)                                                          0.00      1.00      0.00    0.00      0.33 f    (58.10,29.44)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U368/CO (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00              0.02      0.34 f    (57.35,29.48)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n515 (net)                                                            1      1.04
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U369/CI (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00      0.00    0.00      0.34 f    (56.62,32.56)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U369/CO (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00              0.02      0.36 f    (55.87,32.52)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n516 (net)                                                            1      1.25
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U370/CI (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00      0.00    0.00      0.36 f    (54.85,36.16)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U370/CO (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00              0.02      0.38 f    (54.10,36.12)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n519 (net)                                                            2      2.12
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U376/A (SAEDLVT14_INV_4)                                                               0.01      1.00      0.00    0.00      0.38 f    (54.24,38.62)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U376/X (SAEDLVT14_INV_4)                                                               0.00      1.00              0.00      0.38 r    (54.24,38.38)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n521 (net)                                                            1      1.25
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U377/A1 (SAEDLVT14_OAI21_4)                                                            0.00      1.00      0.00    0.00      0.38 r    (54.17,39.07)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U377/X (SAEDLVT14_OAI21_4)                                                             0.01      1.00              0.01      0.39 f    (53.95,39.10)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n529 (net)                                                            2      0.93
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U385/A1 (SAEDLVT14_AOI21_0P5)                                                          0.01      1.00      0.00    0.00      0.39 f    (53.28,40.32)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U385/X (SAEDLVT14_AOI21_0P5)                                                           0.02      1.00              0.02      0.41 r    (53.18,40.26)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n533 (net)                                                            2      1.09
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U391/A1 (SAEDLVT14_OAI21_2)                                                            0.02      1.00      0.00    0.00      0.41 r    (51.88,39.68)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U391/X (SAEDLVT14_OAI21_2)                                                             0.01      1.00              0.01      0.42 f    (51.70,39.68)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n541 (net)                                                            2      0.85
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U399/A1 (SAEDLVT14_AOI21_0P5)                                                          0.01      1.00      0.00    0.00      0.42 f    (50.77,40.32)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U399/X (SAEDLVT14_AOI21_0P5)                                                           0.02      1.00              0.02      0.44 r    (50.66,40.26)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n545 (net)                                                            2      1.36
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U405/A1 (SAEDLVT14_OAI21_3)                                                            0.02      1.00      0.00    0.00      0.44 r    (50.32,40.93)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U405/X (SAEDLVT14_OAI21_3)                                                             0.01      1.00              0.01      0.45 f    (50.11,40.90)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n553 (net)                                                            2      1.21
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U413/A1 (SAEDLVT14_AOI21_0P5)                                                          0.01      1.00      0.00    0.00      0.46 f    (48.62,41.52)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U413/X (SAEDLVT14_AOI21_0P5)                                                           0.02      1.00              0.02      0.47 r    (48.51,41.46)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n557 (net)                                                            2      1.16
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U419/A1 (SAEDLVT14_OAI21_2)                                                            0.02      1.00      0.00    0.00      0.47 r    (47.73,42.72)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U419/X (SAEDLVT14_OAI21_2)                                                             0.01      1.00              0.01      0.49 f    (47.55,42.72)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n565 (net)                                                            2      0.86
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U427/A1 (SAEDLVT14_AOI21_0P5)                                                          0.01      1.00      0.00    0.00      0.49 f    (46.84,42.08)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U427/X (SAEDLVT14_AOI21_0P5)                                                           0.01      1.00              0.01      0.50 r    (46.74,42.14)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n569 (net)                                                            1      0.49
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10541/A (SAEDLVT14_BUF_ECO_2)                            0.01      1.00      --      0.00      0.50 r    (47.14,42.69)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10541/X (SAEDLVT14_BUF_ECO_2)                            0.01      1.00              0.01      0.51 r    (46.88,42.69)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1875 (net)                                                   2      2.15
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U433/A1 (SAEDLVT14_OAI21_4)                                                            0.01      1.00      0.00    0.00      0.51 r    (45.73,41.47)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U433/X (SAEDLVT14_OAI21_4)                                                             0.01      1.00              0.01      0.52 f    (45.51,41.50)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n577 (net)                                                            2      1.22
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U441/A1 (SAEDLVT14_AOI21_0P5)                                                          0.01      1.00      0.00    0.00      0.52 f    (45.14,40.32)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U441/X (SAEDLVT14_AOI21_0P5)                                                           0.02      1.00              0.02      0.54 r    (45.04,40.26)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n581 (net)                                                            2      1.45
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U447/A1 (SAEDLVT14_OAI21_3)                                                            0.02      1.00      0.00    0.00      0.54 r    (44.92,39.73)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U447/X (SAEDLVT14_OAI21_3)                                                             0.01      1.00              0.02      0.55 f    (45.13,39.70)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n589 (net)                                                            2      1.35
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U455/A1 (SAEDLVT14_AOI21_0P5)                                                          0.01      1.00      0.00    0.00      0.56 f    (45.29,39.12)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U455/X (SAEDLVT14_AOI21_0P5)                                                           0.01      1.00              0.01      0.57 r    (45.39,39.06)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n593 (net)                                                            1      0.48
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10531/A (SAEDLVT14_BUF_ECO_2)                            0.01      1.00      0.00    0.00      0.57 r    (46.25,39.09)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10531/X (SAEDLVT14_BUF_ECO_2)                            0.00      1.00              0.01      0.58 r    (45.99,39.09)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1865 (net)                                                   2      1.61
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U461/A1 (SAEDLVT14_OAI21_4)                                                            0.00      1.00      0.00    0.00      0.58 r    (47.80,39.07)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U461/X (SAEDLVT14_OAI21_4)                                                             0.01      1.00              0.01      0.59 f    (48.02,39.10)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n601 (net)                                                            2      1.20
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U469/A1 (SAEDLVT14_AOI21_0P5)                                                          0.01      1.00      0.00    0.00      0.59 f    (48.55,38.48)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U469/X (SAEDLVT14_AOI21_0P5)                                                           0.01      1.00              0.01      0.60 r    (48.65,38.54)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n605 (net)                                                            1      0.75
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10505/A (SAEDLVT14_BUF_ECO_2)                            0.01      1.00      0.00    0.00      0.61 r    (50.25,39.09)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10505/X (SAEDLVT14_BUF_ECO_2)                            0.01      1.00              0.01      0.62 r    (49.98,39.09)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1839 (net)                                                   2      1.92
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U475/A1 (SAEDLVT14_OAI21_4)                                                            0.01      1.00      0.00    0.00      0.62 r    (49.36,37.87)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U475/X (SAEDLVT14_OAI21_4)                                                             0.01      1.00              0.01      0.63 f    (49.58,37.90)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n613 (net)                                                            2      0.82
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U483/A1 (SAEDLVT14_AOI21_0P5)                                                          0.01      1.00      0.00    0.00      0.63 f    (50.25,37.92)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U483/X (SAEDLVT14_AOI21_0P5)                                                           0.01      1.00              0.01      0.64 r    (50.35,37.86)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n617 (net)                                                            1      0.54
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10545/A (SAEDLVT14_BUF_ECO_2)                            0.01      1.00      0.00    0.00      0.64 r    (51.21,37.89)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10545/X (SAEDLVT14_BUF_ECO_2)                            0.01      1.00              0.01      0.66 r    (50.95,37.89)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1879 (net)                                                   2      1.89
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U489/A1 (SAEDLVT14_OAI21_4)                                                            0.01      1.00      0.00    0.00      0.66 r    (52.10,37.33)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U489/X (SAEDLVT14_OAI21_4)                                                             0.01      1.00              0.01      0.66 f    (52.32,37.30)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n625 (net)                                                            2      0.98
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U497/A1 (SAEDLVT14_AOI21_0P5)                                                          0.01      1.00      0.00    0.00      0.66 f    (52.98,37.28)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U497/X (SAEDLVT14_AOI21_0P5)                                                           0.01      1.00              0.01      0.68 r    (53.09,37.34)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n629 (net)                                                            1      0.41
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10509/A (SAEDLVT14_BUF_ECO_2)                            0.01      1.00      0.00    0.00      0.68 r    (52.98,37.89)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10509/X (SAEDLVT14_BUF_ECO_2)                            0.01      1.00              0.01      0.69 r    (52.72,37.89)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1843 (net)                                                   2      1.99
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U503/A1 (SAEDLVT14_OAI21_4)                                                            0.01      1.00      0.00    0.00      0.69 r    (54.54,37.87)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U503/X (SAEDLVT14_OAI21_4)                                                             0.01      1.00              0.01      0.70 f    (54.76,37.90)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n637 (net)                                                            2      1.16
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U511/A1 (SAEDLVT14_AOI21_0P5)                                                          0.01      1.00      0.00    0.00      0.70 f    (57.05,37.28)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U511/X (SAEDLVT14_AOI21_0P5)                                                           0.01      1.00              0.01      0.71 r    (57.16,37.34)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n641 (net)                                                            1      0.95
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10530/A (SAEDLVT14_BUF_CDC_4)                            0.01      1.00      0.00    0.00      0.71 r    (57.05,37.90)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10530/X (SAEDLVT14_BUF_CDC_4)                            0.00      1.00              0.01      0.73 r    (57.36,38.02)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1864 (net)                                                   2      2.68
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U517/A1 (SAEDLVT14_OAI21_V1_6)                                                         0.00      1.00      0.00    0.00      0.73 r    (58.17,36.16)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U517/X (SAEDLVT14_OAI21_V1_6)                                                          0.01      1.00              0.01      0.74 f    (57.97,36.10)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n649 (net)                                                            2      2.24
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U525/A1 (SAEDLVT14_AOI21_0P5)                                                          0.01      1.00      0.00    0.00      0.74 f    (64.68,33.12)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U525/X (SAEDLVT14_AOI21_0P5)                                                           0.01      1.00              0.01      0.75 r    (64.78,33.06)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n653 (net)                                                            1      0.51
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10538/A (SAEDLVT14_BUF_ECO_2)                            0.01      1.00      0.00    0.00      0.75 r    (65.64,33.09)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10538/X (SAEDLVT14_BUF_ECO_2)                            0.01      1.00              0.01      0.76 r    (65.38,33.09)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1872 (net)                                                   2      1.79
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U531/A1 (SAEDLVT14_OAI21_4)                                                            0.01      1.00      0.00    0.00      0.76 r    (65.12,32.53)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U531/X (SAEDLVT14_OAI21_4)                                                             0.01      1.00              0.01      0.77 f    (65.34,32.50)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n661 (net)                                                            2      1.26
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U539/A1 (SAEDLVT14_AOI21_0P5)                                                          0.01      1.00      0.00    0.00      0.77 f    (66.90,32.48)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U539/X (SAEDLVT14_AOI21_0P5)                                                           0.01      1.00              0.01      0.79 r    (67.00,32.54)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n665 (net)                                                            1      0.86
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10528/A (SAEDLVT14_BUF_ECO_2)                            0.01      1.00      0.00    0.00      0.79 r    (68.01,33.71)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10528/X (SAEDLVT14_BUF_ECO_2)                            0.01      1.00              0.02      0.81 r    (67.74,33.71)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1862 (net)                                                   2      2.08
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U545/A1 (SAEDLVT14_OAI21_4)                                                            0.01      1.00      0.00    0.00      0.81 r    (67.64,33.07)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U545/X (SAEDLVT14_OAI21_4)                                                             0.01      1.00              0.01      0.81 f    (67.86,33.10)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n673 (net)                                                            2      0.88
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U553/A1 (SAEDRVT14_AOI21_0P75)                                                         0.01      1.00      0.00    0.00      0.81 f    (68.30,33.68)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U553/X (SAEDRVT14_AOI21_0P75)                                                          0.01      1.00              0.02      0.83 r    (68.41,33.74)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n677 (net)                                                            1      0.56
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10533/A (SAEDLVT14_BUF_ECO_2)                            0.01      1.00      0.00    0.00      0.83 r    (69.78,33.71)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10533/X (SAEDLVT14_BUF_ECO_2)                            0.00      1.00              0.01      0.85 r    (69.52,33.71)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1867 (net)                                                   1      0.86
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10496/A (SAEDLVT14_BUF_CDC_4)                            0.00      1.00      0.00    0.00      0.85 r    (68.45,33.10)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10496/X (SAEDLVT14_BUF_CDC_4)                            0.00      1.00              0.01      0.85 r    (68.75,33.22)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1830 (net)                                                   2      1.76
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U559/A2 (SAEDLVT14_OAI21_V1_4)                                                         0.00      1.00      0.00    0.00      0.85 r    (69.87,33.16)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U559/X (SAEDLVT14_OAI21_V1_4)                                                          0.01      1.00              0.01      0.86 f    (69.33,33.22)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n685 (net)                                                            2      1.14
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U567/A1 (SAEDLVT14_AOI21_0P75)                                                         0.01      1.00      0.00    0.00      0.86 f    (71.41,32.48)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U567/X (SAEDLVT14_AOI21_0P75)                                                          0.01      1.00              0.01      0.87 r    (71.52,32.54)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n689 (net)                                                            1      0.44
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10503/A (SAEDLVT14_BUF_ECO_2)                            0.01      1.00      0.00    0.00      0.87 r    (71.93,33.09)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10503/X (SAEDLVT14_BUF_ECO_2)                            0.01      1.00              0.01      0.89 r    (71.67,33.09)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1837 (net)                                                   2      2.07
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U573/A2 (SAEDLVT14_OAI21_V1_6)                                                         0.01      1.00      --      0.00      0.89 r    (73.12,33.10)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U573/X (SAEDLVT14_OAI21_V1_6)                                                          0.01      1.00              0.01      0.90 f    (72.84,33.10)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n697 (net)                                                            2      2.49
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ctmTdsLR_2_10200/A (SAEDLVT14_INV_S_6)                               0.01      1.00      0.00    0.00      0.90 f    (72.81,33.82)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ctmTdsLR_2_10200/X (SAEDLVT14_INV_S_6)                               0.00      1.00              0.01      0.90 r    (72.81,33.58)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/tmp_net1681 (net)                                                     1      1.32
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ctmTdsLR_1_10199/A1 (SAEDLVT14_OAI21_4)                              0.00      1.00      0.00    0.00      0.90 r    (71.93,34.27)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ctmTdsLR_1_10199/X (SAEDLVT14_OAI21_4)                               0.01      1.00              0.01      0.91 f    (71.71,34.30)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n699 (net)                                                            1      0.84
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U583/CI (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00      0.00    0.00      0.91 f    (71.99,34.96)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U583/CO (SAEDLVT14_ADDF_V2_2)                                                          0.01      1.00              0.02      0.93 f    (72.74,34.93)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n706 (net)                                                            2      1.10
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U591/A1 (SAEDRVT14_AOI21_0P75)                                                         0.01      1.00      0.00    0.00      0.93 f    (70.30,34.32)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U591/X (SAEDRVT14_AOI21_0P75)                                                          0.01      1.00              0.01      0.94 r    (70.20,34.26)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n710 (net)                                                            1      0.44
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10502/A (SAEDLVT14_BUF_ECO_2)                            0.01      1.00      0.00    0.00      0.94 r    (70.60,34.91)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10502/X (SAEDLVT14_BUF_ECO_2)                            0.01      1.00              0.01      0.96 r    (70.33,34.91)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1836 (net)                                                   2      1.88
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U597/A2 (SAEDLVT14_OAI21_V1_4)                                                         0.01      1.00      0.00    0.00      0.96 r    (69.10,34.84)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U597/X (SAEDLVT14_OAI21_V1_4)                                                          0.01      1.00              0.01      0.97 f    (69.65,34.78)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n718 (net)                                                            2      1.40
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U605/A1 (SAEDRVT14_AOI21_0P75)                                                         0.01      1.00      0.00    0.00      0.97 f    (70.30,37.28)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U605/X (SAEDRVT14_AOI21_0P75)                                                          0.02      1.00              0.02      0.99 r    (70.41,37.34)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n722 (net)                                                            1      0.83
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10552/A (SAEDLVT14_BUF_ECO_2)                            0.02      1.00      0.00    0.00      0.99 r    (71.12,37.89)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10552/X (SAEDLVT14_BUF_ECO_2)                            0.00      1.00              0.01      1.01 r    (70.85,37.89)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1886 (net)                                                   1      0.86
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10551/A (SAEDLVT14_BUF_CDC_4)                            0.00      1.00      0.00    0.00      1.01 r    (71.34,37.90)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10551/X (SAEDLVT14_BUF_CDC_4)                            0.00      1.00              0.01      1.02 r    (71.64,38.02)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1885 (net)                                                   1      1.25
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10550/A (SAEDLVT14_BUF_CDC_4)                            0.00      1.00      0.00    0.00      1.02 r    (70.67,38.50)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10550/X (SAEDLVT14_BUF_CDC_4)                            0.00      1.00              0.01      1.02 r    (70.97,38.38)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1884 (net)                                                   1      0.75
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10544/A (SAEDLVT14_BUF_CDC_4)                            0.00      1.00      --      0.00      1.02 r    (71.34,38.50)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10544/X (SAEDLVT14_BUF_CDC_4)                            0.00      1.00              0.01      1.03 r    (71.64,38.38)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1878 (net)                                                   1      1.01
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10539/A (SAEDLVT14_BUF_CDC_4)                            0.00      1.00      0.00    0.00      1.03 r    (72.00,37.90)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10539/X (SAEDLVT14_BUF_CDC_4)                            0.00      1.00              0.01      1.04 r    (72.31,38.02)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1873 (net)                                                   1      1.59
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10508/A (SAEDLVT14_BUF_CDC_4)                            0.00      1.00      0.00    0.00      1.04 r    (70.60,36.10)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10508/X (SAEDLVT14_BUF_CDC_4)                            0.00      1.00              0.01      1.05 r    (70.90,35.98)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1842 (net)                                                   2      1.96
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U611/A1 (SAEDLVT14_OAI21_4)                                                            0.00      1.00      0.00    0.00      1.05 r    (72.67,36.67)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U611/X (SAEDLVT14_OAI21_4)                                                             0.01      1.00              0.01      1.06 f    (72.89,36.70)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n730 (net)                                                            2      0.99
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U619/A1 (SAEDRVT14_AOI21_0P75)                                                         0.01      1.00      0.00    0.00      1.06 f    (73.56,36.72)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U619/X (SAEDRVT14_AOI21_0P75)                                                          0.01      1.00              0.02      1.07 r    (73.66,36.66)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n734 (net)                                                            1      0.64
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10497/A (SAEDLVT14_BUF_ECO_2)                            0.01      1.00      0.00    0.00      1.08 r    (75.04,36.69)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10497/X (SAEDLVT14_BUF_ECO_2)                            0.01      1.00              0.02      1.09 r    (74.77,36.69)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1831 (net)                                                   2      1.84
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U625/A1 (SAEDLVT14_OAI21_4)                                                            0.01      1.00      0.00    0.00      1.09 r    (73.63,37.33)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U625/X (SAEDLVT14_OAI21_4)                                                             0.01      1.00              0.01      1.10 f    (73.85,37.30)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n742 (net)                                                            2      1.00
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U633/A1 (SAEDLVT14_AOI21_0P75)                                                         0.01      1.00      0.00    0.00      1.10 f    (73.70,39.12)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U633/X (SAEDLVT14_AOI21_0P75)                                                          0.01      1.00              0.01      1.11 r    (73.60,39.06)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n746 (net)                                                            1      0.63
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10504/A (SAEDLVT14_BUF_ECO_2)                            0.01      1.00      0.00    0.00      1.11 r    (74.59,39.09)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10504/X (SAEDLVT14_BUF_ECO_2)                            0.01      1.00              0.01      1.13 r    (74.33,39.09)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1838 (net)                                                   2      2.04
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U639/A2 (SAEDLVT14_OAI21_V1_4)                                                         0.01      1.00      0.00    0.00      1.13 r    (72.66,39.64)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U639/X (SAEDLVT14_OAI21_V1_4)                                                          0.01      1.00              0.01      1.14 f    (73.20,39.58)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n754 (net)                                                            2      1.41
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U647/A1 (SAEDRVT14_AOI21_0P75)                                                         0.01      1.00      0.00    0.00      1.14 f    (71.48,39.12)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U647/X (SAEDRVT14_AOI21_0P75)                                                          0.01      1.00              0.02      1.16 r    (71.38,39.06)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n758 (net)                                                            1      0.55
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10498/A (SAEDLVT14_BUF_ECO_2)                            0.01      1.00      0.00    0.00      1.16 r    (72.45,39.09)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10498/X (SAEDLVT14_BUF_ECO_2)                            0.01      1.00              0.02      1.17 r    (72.18,39.09)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1832 (net)                                                   2      2.14
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U653/A2 (SAEDLVT14_OAI21_V1_4)                                                         0.01      1.00      0.00    0.00      1.17 r    (69.92,39.16)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U653/X (SAEDLVT14_OAI21_V1_4)                                                          0.01      1.00              0.01      1.18 f    (70.46,39.22)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n766 (net)                                                            2      1.01
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U661/A1 (SAEDLVT14_AOI21_0P75)                                                         0.01      1.00      0.00    0.00      1.18 f    (71.12,39.68)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U661/X (SAEDLVT14_AOI21_0P75)                                                          0.01      1.00              0.01      1.19 r    (71.22,39.74)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n770 (net)                                                            1      0.46
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10495/A (SAEDLVT14_BUF_ECO_2)                            0.01      1.00      0.00    0.00      1.19 r    (71.71,40.29)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10495/X (SAEDLVT14_BUF_ECO_2)                            0.01      1.00              0.01      1.21 r    (71.44,40.29)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1829 (net)                                                   2      1.91
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U667/A1 (SAEDLVT14_OAI21_4)                                                            0.01      1.00      0.00    0.00      1.21 r    (70.60,41.47)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U667/X (SAEDLVT14_OAI21_4)                                                             0.01      1.00              0.01      1.22 f    (70.38,41.50)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n778 (net)                                                            2      1.28
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U675/A1 (SAEDLVT14_AOI21_0P75)                                                         0.01      1.00      0.00    0.00      1.22 f    (70.01,42.08)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U675/X (SAEDLVT14_AOI21_0P75)                                                          0.01      1.00              0.01      1.23 r    (69.90,42.14)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n782 (net)                                                            1      0.59
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10546/A (SAEDLVT14_BUF_ECO_1)                            0.01      1.00      0.00    0.00      1.23 r    (71.12,42.69)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10546/X (SAEDLVT14_BUF_ECO_1)                            0.00      1.00              0.01      1.24 r    (70.85,42.69)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1880 (net)                                                   1      0.83
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10532/A (SAEDLVT14_BUF_CDC_4)                            0.00      1.00      --      0.00      1.24 r    (70.08,43.30)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10532/X (SAEDLVT14_BUF_CDC_4)                            0.00      1.00              0.01      1.25 r    (70.38,43.18)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1866 (net)                                                   1      0.97
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10511/A (SAEDLVT14_BUF_CDC_4)                            0.00      1.00      0.00    0.00      1.25 r    (70.30,42.10)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_ropt_d_inst_10511/X (SAEDLVT14_BUF_CDC_4)                            0.00      1.00              0.01      1.26 r    (70.60,41.98)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/ropt_net_1845 (net)                                                   2      2.17
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U681/A1 (SAEDLVT14_OAI21_V1_4)                                                         0.00      1.00      0.00    0.00      1.26 r    (68.49,42.10)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U681/X (SAEDLVT14_OAI21_V1_4)                                                          0.01      1.00              0.01      1.27 f    (67.92,41.98)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n790 (net)                                                            2      1.08
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U689/A1 (SAEDLVT14_AOI21_0P75)                                                         0.01      1.00      --      0.00      1.27 f    (68.53,40.32)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U689/X (SAEDLVT14_AOI21_0P75)                                                          0.01      1.00              0.01      1.28 r    (68.63,40.26)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n794 (net)                                                            1      0.52
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_gre_d_BUF_36_inst_10471/A (SAEDLVT14_BUF_ECO_2)                      0.01      1.00      0.00    0.00      1.28 r    (69.56,40.29)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_gre_d_BUF_36_inst_10471/X (SAEDLVT14_BUF_ECO_2)                      0.01      1.00              0.01      1.29 r    (69.30,40.29)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/clock_opt_cts_opt_gre_BUF_36_3 (net)                                  2      2.17
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U695/A1 (SAEDLVT14_OAI21_4)                                                            0.01      1.00      0.00    0.00      1.29 r    (67.86,39.07)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U695/X (SAEDLVT14_OAI21_4)                                                             0.01      1.00              0.01      1.30 f    (68.08,39.10)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n802 (net)                                                            2      1.42
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U703/A1 (SAEDLVT14_AOI21_0P75)                                                         0.01      1.00      0.00    0.00      1.30 f    (68.45,38.48)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U703/X (SAEDLVT14_AOI21_0P75)                                                          0.01      1.00              0.01      1.32 r    (68.56,38.54)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/n806 (net)                                                            1      0.66
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U707/A1 (SAEDLVT14_EN2_1)                                                              0.01      1.00      0.00    0.00      1.32 r    (68.13,37.96)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/U707/X (SAEDLVT14_EN2_1)                                                               0.01      1.00              0.02      1.34 f    (68.38,37.90)
+  fpu_add_frac_dp/DP_OP_16J1_123_4718/O1[63] (net)                                                          1      1.27
+  fpu_add_frac_dp/clock_opt_cts_opt_ropt_d_inst_10510/A (SAEDLVT14_BUF_8)                                                    0.01      1.00      0.00    0.00      1.34 f    (69.56,37.89)
+  fpu_add_frac_dp/clock_opt_cts_opt_ropt_d_inst_10510/X (SAEDLVT14_BUF_8)                                                    0.01      1.00              0.01      1.35 f    (70.02,38.02)
+  fpu_add_frac_dp/a3stg_inc_exp_inv (net)                                                                   2      7.02
+  fpu_add_frac_dp/HFSINV_335_229/A (SAEDLVT14_INV_S_12)                                                                      0.01      1.00      0.00    0.00      1.35 f    (72.96,67.42)
+  fpu_add_frac_dp/HFSINV_335_229/X (SAEDLVT14_INV_S_12)                                                                      0.00      1.00              0.00      1.36 r    (72.97,67.18)
+  fpu_add_frac_dp/HFSNET_11 (net)                                                                           4      4.47
+  fpu_add_frac_dp/U1382/A (SAEDLVT14_ND3B_4)                                                                                 0.00      1.00      0.00    0.00      1.36 r    (72.97,68.48)
+  fpu_add_frac_dp/U1382/X (SAEDLVT14_ND3B_4)                                                                                 0.00      1.00              0.02      1.37 r    (74.74,68.38)
+  fpu_add_frac_dp/n3485 (net)                                                                               1      1.43
+  fpu_add_frac_dp/clock_opt_cts_opt_ropt_d_inst_10519/A (SAEDLVT14_BUF_8)                                                    0.00      1.00      0.00    0.00      1.37 r    (74.89,69.09)
+  fpu_add_frac_dp/clock_opt_cts_opt_ropt_d_inst_10519/X (SAEDLVT14_BUF_8)                                                    0.00      1.00              0.01      1.38 r    (75.35,69.22)
+  fpu_add_frac_dp/ropt_net_1853 (net)                                                                       2      2.02
+  fpu_add_frac_dp/U1383/A1 (SAEDLVT14_OR3_4)                                                                                 0.00      1.00      0.00    0.00      1.38 r    (71.46,69.70)
+  fpu_add_frac_dp/U1383/X (SAEDLVT14_OR3_4)                                                                                  0.01      1.00              0.01      1.40 r    (71.15,69.71)
+  fpu_add_frac_dp/a4stg_rnd_frac_pre1_in[63] (net)                                                          1      2.26
+  fpu_add_frac_dp/clock_opt_cts_opt_ropt_d_inst_10540/A (SAEDLVT14_BUF_20)                                                   0.01      1.00      0.00    0.00      1.40 r    (71.41,69.04)
+  fpu_add_frac_dp/clock_opt_cts_opt_ropt_d_inst_10540/X (SAEDLVT14_BUF_20)                                                   0.00      1.00              0.01      1.41 r    (72.24,69.22)
+  fpu_add_frac_dp/ropt_net_1874 (net)                                                                       2     13.06
+  fpu_add_frac_dp/HFSINV_3429_4756/A (SAEDLVT14_INV_S_20)                                                                    0.00      1.00      0.00    0.00      1.41 r    (70.82,67.78)
+  fpu_add_frac_dp/HFSINV_3429_4756/X (SAEDLVT14_INV_S_20)                                                                    0.01      1.00              0.01      1.41 f    (70.81,68.02)
+  fpu_add_frac_dp/HFSNET_350 (net)                                                                         36     23.03
+  fpu_add_frac_dp/U1389/B (SAEDLVT14_AN2B_MM_4)                                                                              0.01      1.00      0.00    0.00      1.42 f    (67.27,44.50)
+  fpu_add_frac_dp/U1389/X (SAEDLVT14_AN2B_MM_4)                                                                              0.00      1.00              0.01      1.43 f    (66.97,44.50)
+  fpu_add_frac_dp/a4stg_rnd_frac_pre1_in[7] (net)                                                           1      0.75
+  fpu_add_frac_dp/i_a4stg_rnd_frac_pre1/U8/B (SAEDLVT14_AN2B_MM_4)                                                           0.00      1.00      0.00    0.00      1.43 f    (64.53,43.30)
+  fpu_add_frac_dp/i_a4stg_rnd_frac_pre1/U8/X (SAEDLVT14_AN2B_MM_4)                                                           0.00      1.00              0.01      1.44 f    (64.23,43.30)
+  fpu_add_frac_dp/i_a4stg_rnd_frac_pre1/N10 (net)                                                           1      0.45
+  fpu_add_frac_dp/i_a4stg_rnd_frac_pre1/q_reg_7_/D (SAEDRVT14_FSDPQ_V2LP_1)                                                  0.00      1.00      0.00    0.00      1.44 f    (63.35,44.49)     s, n
+  data arrival time                                                                                                                                                1.44
+
+  clock rclk (rise edge)                                                                                                                                 1.33      1.33
+  clock network delay (propagated)                                                                                                                       0.13      1.46
+  fpu_add_frac_dp/i_a4stg_rnd_frac_pre1/q_reg_7_/CK (SAEDRVT14_FSDPQ_V2LP_1)                                                 0.04      1.00      0.00    0.00      1.46 r    (64.54,44.50)     s, n
+  library setup time                                                                                                                   1.00             -0.02      1.44
+  data required time                                                                                                                                               1.44
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                                                                               1.44
+  data arrival time                                                                                                                                               -1.44
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                                                                      0.00
+
+
+1

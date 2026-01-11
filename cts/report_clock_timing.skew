@@ -1,0 +1,31 @@
+Information: Timer using 1 threads
+****************************************
+Report : clock timing
+        -type skew
+        -nworst 1
+        -setup
+Design : fpu_add
+Version: T-2022.03-SP4
+Date   : Wed Jul 30 18:23:21 2025
+****************************************
+
+  Mode: func_mode
+  Clock: rclk
+
+  Clock Pin                                          Latency      Skew             Corner
+---------------------------------------------------------------------------------------------------
+  fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_59_/CK         0.29              rp-+   ss0p6v125c
+  fpu_add_frac_dp/i_astg_xtra_regs/q_reg_6_/CK          0.09      0.19    rp-+   ss0p6v125c
+
+---------------------------------------------------------------------------------------------------
+
+  Mode: turbo_mode
+  Clock: rclk
+
+  Clock Pin                                          Latency      Skew             Corner
+---------------------------------------------------------------------------------------------------
+  fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_59_/CK         0.27              rp-+   ss0p6vm40c
+  fpu_add_frac_dp/i_astg_xtra_regs/q_reg_17_/CK         0.09      0.18    rp-+   ss0p6vm40c
+
+---------------------------------------------------------------------------------------------------
+1

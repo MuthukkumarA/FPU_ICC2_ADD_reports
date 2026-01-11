@@ -1,0 +1,109 @@
+****************************************
+Report : qor
+Design : fpu_add
+Version: T-2022.03-SP4
+Date   : Wed Jul 30 17:44:00 2025
+****************************************
+
+
+Scenario           'func_mode::ss0p6v125c'
+Timing Path Group  '**in2reg_default**'
+----------------------------------------
+Levels of Logic:                     13
+Critical Path Length:              1.19
+Critical Path Slack:               0.43
+Critical Path Clk Period:          1.67
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+----------------------------------------
+
+Scenario           'func_mode::ss0p6v125c'
+Timing Path Group  '**reg2out_default**'
+----------------------------------------
+Levels of Logic:                      6
+Critical Path Length:              0.53
+Critical Path Slack:               0.63
+Critical Path Clk Period:          1.67
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+----------------------------------------
+
+Scenario           'func_mode::ss0p6v125c'
+Timing Path Group  '**in2out_default**'
+----------------------------------------
+Levels of Logic:                      7
+Critical Path Length:              0.96
+Critical Path Slack:               0.20
+Critical Path Clk Period:          1.67
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+----------------------------------------
+
+Scenario           'func_mode::ss0p6v125c'
+Timing Path Group  'rclk'
+----------------------------------------
+Levels of Logic:                     72
+Critical Path Length:              1.62
+Critical Path Slack:               0.00
+Critical Path Clk Period:          1.67
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+----------------------------------------
+
+
+Cell Count
+----------------------------------------
+Hierarchical Cell Count:            271
+Hierarchical Port Count:          12002
+Leaf Cell Count:                  11062
+Buf/Inv Cell Count:                2263
+Buf Cell Count:                     371
+Inv Cell Count:                    1892
+CT Buf/Inv Cell Count:                0
+Combinational Cell Count:          9450
+   Single-bit Isolation Cell Count:                        0
+   Multi-bit Isolation Cell Count:                         0
+   Isolation Cell Banking Ratio:                           0.00%
+   Single-bit Level Shifter Cell Count:                    0
+   Multi-bit Level Shifter Cell Count:                     0
+   Level Shifter Cell Banking Ratio:                       0.00%
+   Single-bit ELS Cell Count:                              0
+   Multi-bit ELS Cell Count:                               0
+   ELS Cell Banking Ratio:                                 0.00%
+Sequential Cell Count:             1612
+   Integrated Clock-Gating Cell Count:                     40
+   Sequential Macro Cell Count:                            0
+   Single-bit Sequential Cell Count:                       1572
+   Multi-bit Sequential Cell Count:                        0
+   Sequential Cell Banking Ratio:                          0.00%
+   BitsPerflop:                                            1.00
+Macro Count:                          0
+----------------------------------------
+
+
+Area
+----------------------------------------
+Combinational Area:             3108.18
+Noncombinational Area:          1776.22
+Buf/Inv Area:                    708.93
+Total Buffer Area:               370.61
+Total Inverter Area:             338.33
+Macro/Black Box Area:              0.00
+Net Area:                             0
+Net XLength:                   35050.77
+Net YLength:                   38389.72
+----------------------------------------
+Cell Area (netlist):                           4884.40
+Cell Area (netlist and physical only):         5158.08
+Net Length:                    73440.49
+
+
+Design Rules
+----------------------------------------
+Total Number of Nets:             11407
+Nets with Violations:                 0
+Max Trans Violations:                 0
+Max Cap Violations:                   0
+----------------------------------------
+
+1

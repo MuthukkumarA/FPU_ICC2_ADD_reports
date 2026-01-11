@@ -1,0 +1,790 @@
+Warning: Use -per_clock_root option along with -type latency option to split the reporting of a clock to per clock root, so that the clock trees associated with different root pins are reported separately
+ Info: Initializing timer in CLOCK_SYN_REPORT_MODE
+Information: The value of option cts.compile.enable_cell_relocation has been overridden to "leaf_only" to support latency-driven placement. (CTS-973)
+Warning: time.si_enable_analysis is on, it could increase the runtime and memory usage. 
+****************************************
+Report : clock qor
+        -type latency
+        -show_paths
+        -nosplit
+Design : fpu_add
+Version: T-2022.03-SP4
+Date   : Fri Aug  8 18:31:22 2025
+****************************************
+
+Attributes
+===========
+M Master Clock
+G Generated Clock
+& Internal Generated Clock
+U User Defined Skew Group
+D Default Skew Group
+* Generated Clock Balanced Separately
+
+=================================================
+==== Latency Reporting for Corner ss0p6v125c ====
+=================================================
+
+================================================= Summary Table for Corner ss0p6v125c ==================================================
+Clock /                               Attrs     Sinks    Target    Global    Target       Max       Min    Median   Latency  Boundary
+Skew Group                                                 Skew      Skew   Latency   Latency   Latency   Latency   Std Dev      Skew
+----------------------------------------------------------------------------------------------------------------------------------------
+### Mode: func_mode, Scenario: func_mode::ss0p6v125c
+rclk                                    M,D      1572      0.25      0.23        --      0.27      0.04      0.12      0.04        --
+----------------------------------------------------------------------------------------------------------------------------------------
+All Clocks                                       1572        --      0.23        --      0.27      0.04        --        --        --
+
+
+  & = Offset derived from max_clock_tree_path / min_clock_tree_path
+  r = latency reported is for a rising edge triggered event at the sink
+  f = latency reported is for a falling edge triggered event at the sink
+
+
+Showing 5 largest and 5 smallest datapoints per clock / skew group (L=largest, S=smallest)
+======================================== Details Table for Corner ss0p6v125c =========================================
+Clock /                                Sink                             Launch     Capture        Late       Early
+Skew Group                             Name                            Latency     Latency      Offset      Offset
+----------------------------------------------------------------------------------------------------------------------
+### Mode: func_mode, Scenario: func_mode::ss0p6v125c
+rclk
+                                   L   fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_56_/CK      0.27 r      0.26 r        --        --
+                                   L   fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_45_/CK      0.27 r      0.26 r        --        --
+                                   L   fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_48_/CK      0.27 r      0.26 r        --        --
+                                   L   fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_2_/CK      0.27 r      0.26 r        --        --
+                                   L   fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_42_/CK      0.27 r      0.26 r        --        --
+                                   S   fpu_add_frac_dp/i_a3stg_frac2/q_reg_27_/CK      0.04 r      0.04 r        --        --
+                                   S   fpu_add_frac_dp/i_a3stg_frac2/q_reg_28_/CK      0.04 r      0.04 r        --        --
+                                   S   fpu_add_frac_dp/i_a3stg_frac2/q_reg_24_/CK      0.04 r      0.04 r        --        --
+                                   S   fpu_add_frac_dp/i_a3stg_frac2/q_reg_21_/CK      0.04 r      0.04 r        --        --
+                                   S   fpu_add_frac_dp/i_a3stg_frac2/q_reg_29_/CK      0.04 r      0.04 r        --        --
+
+
+============================================
+==== Path Reports for Corner ss0p6v125c ====
+============================================
+Reporting paths for 5 largest and 5 smallest datapoints per clock / skew group
+
+---------------------------------------------
+Largest Path #1
+Mode                : func_mode
+Corner              : ss0p6v125c
+Scenario            : func_mode::ss0p6v125c
+Skew Group          : default_rclk
+Clock Fanout        : rclk
+Clock at Sink       : rclk
+Sink                : fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_56_/CK
+Latency             : 0.27
+---------------------------------------------
+
+  Point                                          Fanout   Cap    Trans    Incr     Path  
+  ----------------------------------------------------------------------------------------------
+  source latency                                                           0.00    0.00
+  rclk (in)                                         1      2.02    0.00    0.00    0.00 r
+  eco_cell_158/A (SAEDRVT14_BUF_20)                                0.00    0.00    0.00 r
+  eco_cell_158/X (SAEDRVT14_BUF_20)                 4     16.76    0.01    0.01    0.01 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSNET_10 (fpu_add_fpu_add_frac_dp_1)    4  16.76   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clock_opt_cts_ZCTSNET_0 (fpu_add_clken_buf_3)    4  16.76   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/A1 (SAEDLVT14_AN2_8)        0.01    0.00    0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/X (SAEDLVT14_AN2_8)   23  42.60   0.03   0.03   0.04 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clk (fpu_add_clken_buf_3)   23  42.60   0.03   0.00   0.04 r
+  fpu_add_frac_dp/clock_opt_cts_sbcto_st1_inst_9087/A (SAEDLVT14_BUF_4)   0.03   0.00   0.04 r
+  fpu_add_frac_dp/clock_opt_cts_sbcto_st1_inst_9087/X (SAEDLVT14_BUF_4)   27  22.01   0.03   0.03   0.07 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSBUF_11110_7601/A (SAEDLVT14_BUF_1P5)   0.03   0.00   0.07 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSBUF_11110_7601/X (SAEDLVT14_BUF_1P5)   31  17.09   0.05   0.05   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk (fpu_add_dffe_s_SIZE64_16)   31  17.09   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/CLK (fpu_add_SNPS_CLOCK_GATE_HIGH_dffe_s_SIZE64_0_12)   31  17.09   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/latch/CK (SAEDRVT14_CKGTPLT_V5_1)   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/latch/Q (SAEDRVT14_CKGTPLT_V5_1)   26  11.87   0.07   0.08   0.20 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/ENCLK (fpu_add_SNPS_CLOCK_GATE_HIGH_dffe_s_SIZE64_0_12)   26  11.87   0.07   0.00   0.20 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clock_opt_cts_ZCTSBUF_1365_7579/A (SAEDRVT14_BUF_S_1P5)   0.07   0.00   0.20 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clock_opt_cts_ZCTSBUF_1365_7579/X (SAEDRVT14_BUF_S_1P5)   17   6.56   0.05   0.06   0.27 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_56_/CK (SAEDRVT14_FSDPQ_V2LP_1)   0.05   0.00   0.27 r
+  ----------------------------------------------------------------------------------------------
+  total clock latency                                                              0.27
+
+
+---------------------------------------------
+Largest Path #2
+Mode                : func_mode
+Corner              : ss0p6v125c
+Scenario            : func_mode::ss0p6v125c
+Skew Group          : default_rclk
+Clock Fanout        : rclk
+Clock at Sink       : rclk
+Sink                : fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_45_/CK
+Latency             : 0.27
+---------------------------------------------
+
+  Point                                          Fanout   Cap    Trans    Incr     Path  
+  ----------------------------------------------------------------------------------------------
+  source latency                                                           0.00    0.00
+  rclk (in)                                         1      2.02    0.00    0.00    0.00 r
+  eco_cell_158/A (SAEDRVT14_BUF_20)                                0.00    0.00    0.00 r
+  eco_cell_158/X (SAEDRVT14_BUF_20)                 4     16.76    0.01    0.01    0.01 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSNET_10 (fpu_add_fpu_add_frac_dp_1)    4  16.76   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clock_opt_cts_ZCTSNET_0 (fpu_add_clken_buf_3)    4  16.76   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/A1 (SAEDLVT14_AN2_8)        0.01    0.00    0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/X (SAEDLVT14_AN2_8)   23  42.60   0.03   0.03   0.04 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clk (fpu_add_clken_buf_3)   23  42.60   0.03   0.00   0.04 r
+  fpu_add_frac_dp/clock_opt_cts_sbcto_st1_inst_9087/A (SAEDLVT14_BUF_4)   0.03   0.00   0.04 r
+  fpu_add_frac_dp/clock_opt_cts_sbcto_st1_inst_9087/X (SAEDLVT14_BUF_4)   27  22.01   0.03   0.03   0.07 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSBUF_11110_7601/A (SAEDLVT14_BUF_1P5)   0.03   0.00   0.07 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSBUF_11110_7601/X (SAEDLVT14_BUF_1P5)   31  17.09   0.05   0.05   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk (fpu_add_dffe_s_SIZE64_16)   31  17.09   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/CLK (fpu_add_SNPS_CLOCK_GATE_HIGH_dffe_s_SIZE64_0_12)   31  17.09   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/latch/CK (SAEDRVT14_CKGTPLT_V5_1)   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/latch/Q (SAEDRVT14_CKGTPLT_V5_1)   26  11.87   0.07   0.08   0.20 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/ENCLK (fpu_add_SNPS_CLOCK_GATE_HIGH_dffe_s_SIZE64_0_12)   26  11.87   0.07   0.00   0.20 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clock_opt_cts_ZCTSBUF_1365_7579/A (SAEDRVT14_BUF_S_1P5)   0.07   0.00   0.20 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clock_opt_cts_ZCTSBUF_1365_7579/X (SAEDRVT14_BUF_S_1P5)   17   6.56   0.05   0.06   0.27 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_45_/CK (SAEDRVT14_FSDPQ_V2LP_1)   0.05   0.00   0.27 r
+  ----------------------------------------------------------------------------------------------
+  total clock latency                                                              0.27
+
+
+---------------------------------------------
+Largest Path #3
+Mode                : func_mode
+Corner              : ss0p6v125c
+Scenario            : func_mode::ss0p6v125c
+Skew Group          : default_rclk
+Clock Fanout        : rclk
+Clock at Sink       : rclk
+Sink                : fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_48_/CK
+Latency             : 0.27
+---------------------------------------------
+
+  Point                                          Fanout   Cap    Trans    Incr     Path  
+  ----------------------------------------------------------------------------------------------
+  source latency                                                           0.00    0.00
+  rclk (in)                                         1      2.02    0.00    0.00    0.00 r
+  eco_cell_158/A (SAEDRVT14_BUF_20)                                0.00    0.00    0.00 r
+  eco_cell_158/X (SAEDRVT14_BUF_20)                 4     16.76    0.01    0.01    0.01 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSNET_10 (fpu_add_fpu_add_frac_dp_1)    4  16.76   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clock_opt_cts_ZCTSNET_0 (fpu_add_clken_buf_3)    4  16.76   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/A1 (SAEDLVT14_AN2_8)        0.01    0.00    0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/X (SAEDLVT14_AN2_8)   23  42.60   0.03   0.03   0.04 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clk (fpu_add_clken_buf_3)   23  42.60   0.03   0.00   0.04 r
+  fpu_add_frac_dp/clock_opt_cts_sbcto_st1_inst_9087/A (SAEDLVT14_BUF_4)   0.03   0.00   0.04 r
+  fpu_add_frac_dp/clock_opt_cts_sbcto_st1_inst_9087/X (SAEDLVT14_BUF_4)   27  22.01   0.03   0.03   0.07 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSBUF_11110_7601/A (SAEDLVT14_BUF_1P5)   0.03   0.00   0.07 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSBUF_11110_7601/X (SAEDLVT14_BUF_1P5)   31  17.09   0.05   0.05   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk (fpu_add_dffe_s_SIZE64_16)   31  17.09   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/CLK (fpu_add_SNPS_CLOCK_GATE_HIGH_dffe_s_SIZE64_0_12)   31  17.09   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/latch/CK (SAEDRVT14_CKGTPLT_V5_1)   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/latch/Q (SAEDRVT14_CKGTPLT_V5_1)   26  11.87   0.07   0.08   0.20 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/ENCLK (fpu_add_SNPS_CLOCK_GATE_HIGH_dffe_s_SIZE64_0_12)   26  11.87   0.07   0.00   0.20 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clock_opt_cts_ZCTSBUF_1365_7579/A (SAEDRVT14_BUF_S_1P5)   0.07   0.00   0.20 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clock_opt_cts_ZCTSBUF_1365_7579/X (SAEDRVT14_BUF_S_1P5)   17   6.56   0.05   0.06   0.27 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_48_/CK (SAEDRVT14_FSDPQ_V2LP_1)   0.05   0.00   0.27 r
+  ----------------------------------------------------------------------------------------------
+  total clock latency                                                              0.27
+
+
+---------------------------------------------
+Largest Path #4
+Mode                : func_mode
+Corner              : ss0p6v125c
+Scenario            : func_mode::ss0p6v125c
+Skew Group          : default_rclk
+Clock Fanout        : rclk
+Clock at Sink       : rclk
+Sink                : fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_2_/CK
+Latency             : 0.27
+---------------------------------------------
+
+  Point                                          Fanout   Cap    Trans    Incr     Path  
+  ----------------------------------------------------------------------------------------------
+  source latency                                                           0.00    0.00
+  rclk (in)                                         1      2.02    0.00    0.00    0.00 r
+  eco_cell_158/A (SAEDRVT14_BUF_20)                                0.00    0.00    0.00 r
+  eco_cell_158/X (SAEDRVT14_BUF_20)                 4     16.76    0.01    0.01    0.01 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSNET_10 (fpu_add_fpu_add_frac_dp_1)    4  16.76   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clock_opt_cts_ZCTSNET_0 (fpu_add_clken_buf_3)    4  16.76   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/A1 (SAEDLVT14_AN2_8)        0.01    0.00    0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/X (SAEDLVT14_AN2_8)   23  42.60   0.03   0.03   0.04 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clk (fpu_add_clken_buf_3)   23  42.60   0.03   0.00   0.04 r
+  fpu_add_frac_dp/clock_opt_cts_sbcto_st1_inst_9087/A (SAEDLVT14_BUF_4)   0.03   0.00   0.04 r
+  fpu_add_frac_dp/clock_opt_cts_sbcto_st1_inst_9087/X (SAEDLVT14_BUF_4)   27  22.01   0.03   0.03   0.07 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSBUF_11110_7601/A (SAEDLVT14_BUF_1P5)   0.03   0.00   0.07 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSBUF_11110_7601/X (SAEDLVT14_BUF_1P5)   31  17.09   0.05   0.05   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk (fpu_add_dffe_s_SIZE64_16)   31  17.09   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/CLK (fpu_add_SNPS_CLOCK_GATE_HIGH_dffe_s_SIZE64_0_12)   31  17.09   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/latch/CK (SAEDRVT14_CKGTPLT_V5_1)   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/latch/Q (SAEDRVT14_CKGTPLT_V5_1)   26  11.87   0.07   0.08   0.20 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/ENCLK (fpu_add_SNPS_CLOCK_GATE_HIGH_dffe_s_SIZE64_0_12)   26  11.87   0.07   0.00   0.20 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clock_opt_cts_ZCTSBUF_1365_7579/A (SAEDRVT14_BUF_S_1P5)   0.07   0.00   0.20 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clock_opt_cts_ZCTSBUF_1365_7579/X (SAEDRVT14_BUF_S_1P5)   17   6.56   0.05   0.06   0.27 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_2_/CK (SAEDRVT14_FSDPQ_V2LP_1)   0.05   0.00   0.27 r
+  ----------------------------------------------------------------------------------------------
+  total clock latency                                                              0.27
+
+
+---------------------------------------------
+Largest Path #5
+Mode                : func_mode
+Corner              : ss0p6v125c
+Scenario            : func_mode::ss0p6v125c
+Skew Group          : default_rclk
+Clock Fanout        : rclk
+Clock at Sink       : rclk
+Sink                : fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_42_/CK
+Latency             : 0.27
+---------------------------------------------
+
+  Point                                          Fanout   Cap    Trans    Incr     Path  
+  ----------------------------------------------------------------------------------------------
+  source latency                                                           0.00    0.00
+  rclk (in)                                         1      2.02    0.00    0.00    0.00 r
+  eco_cell_158/A (SAEDRVT14_BUF_20)                                0.00    0.00    0.00 r
+  eco_cell_158/X (SAEDRVT14_BUF_20)                 4     16.76    0.01    0.01    0.01 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSNET_10 (fpu_add_fpu_add_frac_dp_1)    4  16.76   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clock_opt_cts_ZCTSNET_0 (fpu_add_clken_buf_3)    4  16.76   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/A1 (SAEDLVT14_AN2_8)        0.01    0.00    0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/X (SAEDLVT14_AN2_8)   23  42.60   0.03   0.03   0.04 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clk (fpu_add_clken_buf_3)   23  42.60   0.03   0.00   0.04 r
+  fpu_add_frac_dp/clock_opt_cts_sbcto_st1_inst_9087/A (SAEDLVT14_BUF_4)   0.03   0.00   0.04 r
+  fpu_add_frac_dp/clock_opt_cts_sbcto_st1_inst_9087/X (SAEDLVT14_BUF_4)   27  22.01   0.03   0.03   0.07 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSBUF_11110_7601/A (SAEDLVT14_BUF_1P5)   0.03   0.00   0.07 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSBUF_11110_7601/X (SAEDLVT14_BUF_1P5)   31  17.09   0.05   0.05   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk (fpu_add_dffe_s_SIZE64_16)   31  17.09   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/CLK (fpu_add_SNPS_CLOCK_GATE_HIGH_dffe_s_SIZE64_0_12)   31  17.09   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/latch/CK (SAEDRVT14_CKGTPLT_V5_1)   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/latch/Q (SAEDRVT14_CKGTPLT_V5_1)   26  11.87   0.07   0.08   0.20 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/ENCLK (fpu_add_SNPS_CLOCK_GATE_HIGH_dffe_s_SIZE64_0_12)   26  11.87   0.07   0.00   0.20 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clock_opt_cts_ZCTSBUF_1365_7579/A (SAEDRVT14_BUF_S_1P5)   0.07   0.00   0.20 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clock_opt_cts_ZCTSBUF_1365_7579/X (SAEDRVT14_BUF_S_1P5)   17   6.56   0.05   0.06   0.27 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_42_/CK (SAEDRVT14_FSDPQ_V2LP_1)   0.05   0.00   0.27 r
+  ----------------------------------------------------------------------------------------------
+  total clock latency                                                              0.27
+
+
+---------------------------------------------
+Smallest Path #1
+Mode                : func_mode
+Corner              : ss0p6v125c
+Scenario            : func_mode::ss0p6v125c
+Skew Group          : default_rclk
+Clock Fanout        : rclk
+Clock at Sink       : rclk
+Sink                : fpu_add_frac_dp/i_a3stg_frac2/q_reg_27_/CK
+Latency             : 0.04
+---------------------------------------------
+
+  Point                                          Fanout   Cap    Trans    Incr     Path  
+  ----------------------------------------------------------------------------------------------
+  source latency                                                           0.00    0.00
+  rclk (in)                                         1      2.02    0.00    0.00    0.00 r
+  eco_cell_158/A (SAEDRVT14_BUF_20)                                0.00   -0.00   -0.00 r
+  eco_cell_158/X (SAEDRVT14_BUF_20)                 4     16.76    0.01    0.01    0.01 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSNET_10 (fpu_add_fpu_add_frac_dp_1)    4  16.76   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clock_opt_cts_ZCTSNET_0 (fpu_add_clken_buf_3)    4  16.76   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/A1 (SAEDLVT14_AN2_8)        0.01    0.00    0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/X (SAEDLVT14_AN2_8)   23  42.60   0.03   0.03   0.04 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clk (fpu_add_clken_buf_3)   23  42.60   0.03   0.00   0.04 r
+  fpu_add_frac_dp/i_a3stg_frac2/clock_opt_cts_ZCTSNET_2 (fpu_add_dff_s_SIZE64_4)   23  42.60   0.03   0.00   0.04 r
+  fpu_add_frac_dp/i_a3stg_frac2/q_reg_27_/CK (SAEDRVT14_FSDPQ_V2LP_1)   0.03   0.00   0.04 r
+  ----------------------------------------------------------------------------------------------
+  total clock latency                                                              0.04
+
+
+---------------------------------------------
+Smallest Path #2
+Mode                : func_mode
+Corner              : ss0p6v125c
+Scenario            : func_mode::ss0p6v125c
+Skew Group          : default_rclk
+Clock Fanout        : rclk
+Clock at Sink       : rclk
+Sink                : fpu_add_frac_dp/i_a3stg_frac2/q_reg_28_/CK
+Latency             : 0.04
+---------------------------------------------
+
+  Point                                          Fanout   Cap    Trans    Incr     Path  
+  ----------------------------------------------------------------------------------------------
+  source latency                                                           0.00    0.00
+  rclk (in)                                         1      2.02    0.00    0.00    0.00 r
+  eco_cell_158/A (SAEDRVT14_BUF_20)                                0.00   -0.00   -0.00 r
+  eco_cell_158/X (SAEDRVT14_BUF_20)                 4     16.76    0.01    0.01    0.01 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSNET_10 (fpu_add_fpu_add_frac_dp_1)    4  16.76   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clock_opt_cts_ZCTSNET_0 (fpu_add_clken_buf_3)    4  16.76   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/A1 (SAEDLVT14_AN2_8)        0.01    0.00    0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/X (SAEDLVT14_AN2_8)   23  42.60   0.03   0.03   0.04 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clk (fpu_add_clken_buf_3)   23  42.60   0.03   0.00   0.04 r
+  fpu_add_frac_dp/i_a3stg_frac2/clock_opt_cts_ZCTSNET_2 (fpu_add_dff_s_SIZE64_4)   23  42.60   0.03   0.00   0.04 r
+  fpu_add_frac_dp/i_a3stg_frac2/q_reg_28_/CK (SAEDRVT14_FSDPQ_V2LP_1)   0.03   0.00   0.04 r
+  ----------------------------------------------------------------------------------------------
+  total clock latency                                                              0.04
+
+
+---------------------------------------------
+Smallest Path #3
+Mode                : func_mode
+Corner              : ss0p6v125c
+Scenario            : func_mode::ss0p6v125c
+Skew Group          : default_rclk
+Clock Fanout        : rclk
+Clock at Sink       : rclk
+Sink                : fpu_add_frac_dp/i_a3stg_frac2/q_reg_24_/CK
+Latency             : 0.04
+---------------------------------------------
+
+  Point                                          Fanout   Cap    Trans    Incr     Path  
+  ----------------------------------------------------------------------------------------------
+  source latency                                                           0.00    0.00
+  rclk (in)                                         1      2.02    0.00    0.00    0.00 r
+  eco_cell_158/A (SAEDRVT14_BUF_20)                                0.00   -0.00   -0.00 r
+  eco_cell_158/X (SAEDRVT14_BUF_20)                 4     16.76    0.01    0.01    0.01 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSNET_10 (fpu_add_fpu_add_frac_dp_1)    4  16.76   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clock_opt_cts_ZCTSNET_0 (fpu_add_clken_buf_3)    4  16.76   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/A1 (SAEDLVT14_AN2_8)        0.01    0.00    0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/X (SAEDLVT14_AN2_8)   23  42.60   0.03   0.03   0.04 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clk (fpu_add_clken_buf_3)   23  42.60   0.03   0.00   0.04 r
+  fpu_add_frac_dp/i_a3stg_frac2/clock_opt_cts_ZCTSNET_2 (fpu_add_dff_s_SIZE64_4)   23  42.60   0.03   0.00   0.04 r
+  fpu_add_frac_dp/i_a3stg_frac2/q_reg_24_/CK (SAEDRVT14_FSDPQ_V2LP_1)   0.03   0.00   0.04 r
+  ----------------------------------------------------------------------------------------------
+  total clock latency                                                              0.04
+
+
+---------------------------------------------
+Smallest Path #4
+Mode                : func_mode
+Corner              : ss0p6v125c
+Scenario            : func_mode::ss0p6v125c
+Skew Group          : default_rclk
+Clock Fanout        : rclk
+Clock at Sink       : rclk
+Sink                : fpu_add_frac_dp/i_a3stg_frac2/q_reg_21_/CK
+Latency             : 0.04
+---------------------------------------------
+
+  Point                                          Fanout   Cap    Trans    Incr     Path  
+  ----------------------------------------------------------------------------------------------
+  source latency                                                           0.00    0.00
+  rclk (in)                                         1      2.02    0.00    0.00    0.00 r
+  eco_cell_158/A (SAEDRVT14_BUF_20)                                0.00   -0.00   -0.00 r
+  eco_cell_158/X (SAEDRVT14_BUF_20)                 4     16.76    0.01    0.01    0.01 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSNET_10 (fpu_add_fpu_add_frac_dp_1)    4  16.76   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clock_opt_cts_ZCTSNET_0 (fpu_add_clken_buf_3)    4  16.76   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/A1 (SAEDLVT14_AN2_8)        0.01    0.00    0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/X (SAEDLVT14_AN2_8)   23  42.60   0.03   0.03   0.04 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clk (fpu_add_clken_buf_3)   23  42.60   0.03   0.00   0.04 r
+  fpu_add_frac_dp/i_a3stg_frac2/clock_opt_cts_ZCTSNET_2 (fpu_add_dff_s_SIZE64_4)   23  42.60   0.03   0.00   0.04 r
+  fpu_add_frac_dp/i_a3stg_frac2/q_reg_21_/CK (SAEDRVT14_FSDPQ_V2LP_1)   0.03   0.00   0.04 r
+  ----------------------------------------------------------------------------------------------
+  total clock latency                                                              0.04
+
+
+---------------------------------------------
+Smallest Path #5
+Mode                : func_mode
+Corner              : ss0p6v125c
+Scenario            : func_mode::ss0p6v125c
+Skew Group          : default_rclk
+Clock Fanout        : rclk
+Clock at Sink       : rclk
+Sink                : fpu_add_frac_dp/i_a3stg_frac2/q_reg_29_/CK
+Latency             : 0.04
+---------------------------------------------
+
+  Point                                          Fanout   Cap    Trans    Incr     Path  
+  ----------------------------------------------------------------------------------------------
+  source latency                                                           0.00    0.00
+  rclk (in)                                         1      2.02    0.00    0.00    0.00 r
+  eco_cell_158/A (SAEDRVT14_BUF_20)                                0.00   -0.00   -0.00 r
+  eco_cell_158/X (SAEDRVT14_BUF_20)                 4     16.76    0.01    0.01    0.01 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSNET_10 (fpu_add_fpu_add_frac_dp_1)    4  16.76   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clock_opt_cts_ZCTSNET_0 (fpu_add_clken_buf_3)    4  16.76   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/A1 (SAEDLVT14_AN2_8)        0.01    0.00    0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/X (SAEDLVT14_AN2_8)   23  42.60   0.03   0.03   0.04 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clk (fpu_add_clken_buf_3)   23  42.60   0.03   0.00   0.04 r
+  fpu_add_frac_dp/i_a3stg_frac2/clock_opt_cts_ZCTSNET_2 (fpu_add_dff_s_SIZE64_4)   23  42.60   0.03   0.00   0.04 r
+  fpu_add_frac_dp/i_a3stg_frac2/q_reg_29_/CK (SAEDRVT14_FSDPQ_V2LP_1)   0.03   0.00   0.04 r
+  ----------------------------------------------------------------------------------------------
+  total clock latency                                                              0.04
+
+
+=================================================
+==== Latency Reporting for Corner ss0p6vm40c ====
+=================================================
+
+================================================= Summary Table for Corner ss0p6vm40c ==================================================
+Clock /                               Attrs     Sinks    Target    Global    Target       Max       Min    Median   Latency  Boundary
+Skew Group                                                 Skew      Skew   Latency   Latency   Latency   Latency   Std Dev      Skew
+----------------------------------------------------------------------------------------------------------------------------------------
+### Mode: turbo_mode, Scenario: turbo_mode::ss0p6vm40c
+rclk                                    M,D      1572      0.20      0.22        --      0.26      0.04      0.12      0.04        --
+----------------------------------------------------------------------------------------------------------------------------------------
+All Clocks                                       1572        --      0.22        --      0.26      0.04        --        --        --
+
+
+  & = Offset derived from max_clock_tree_path / min_clock_tree_path
+  r = latency reported is for a rising edge triggered event at the sink
+  f = latency reported is for a falling edge triggered event at the sink
+
+
+Showing 5 largest and 5 smallest datapoints per clock / skew group (L=largest, S=smallest)
+======================================== Details Table for Corner ss0p6vm40c =========================================
+Clock /                                Sink                             Launch     Capture        Late       Early
+Skew Group                             Name                            Latency     Latency      Offset      Offset
+----------------------------------------------------------------------------------------------------------------------
+### Mode: turbo_mode, Scenario: turbo_mode::ss0p6vm40c
+rclk
+                                   L   fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_42_/CK      0.26 r      0.25 r        --        --
+                                   L   fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_6_/CK      0.26 r      0.25 r        --        --
+                                   L   fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_5_/CK      0.26 r      0.25 r        --        --
+                                   L   fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_4_/CK      0.26 r      0.25 r        --        --
+                                   L   fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_2_/CK      0.26 r      0.25 r        --        --
+                                   S   fpu_add_frac_dp/i_a3stg_frac2/q_reg_21_/CK      0.04 r      0.04 r        --        --
+                                   S   fpu_add_frac_dp/i_a3stg_frac2/q_reg_24_/CK      0.04 r      0.04 r        --        --
+                                   S   fpu_add_frac_dp/i_a3stg_frac2/q_reg_28_/CK      0.04 r      0.04 r        --        --
+                                   S   fpu_add_frac_dp/i_a3stg_frac2/q_reg_18_/CK      0.04 r      0.04 r        --        --
+                                   S   fpu_add_frac_dp/i_a3stg_frac2/q_reg_27_/CK      0.04 r      0.04 r        --        --
+
+
+============================================
+==== Path Reports for Corner ss0p6vm40c ====
+============================================
+Reporting paths for 5 largest and 5 smallest datapoints per clock / skew group
+
+---------------------------------------------
+Largest Path #1
+Mode                : turbo_mode
+Corner              : ss0p6vm40c
+Scenario            : turbo_mode::ss0p6vm40c
+Skew Group          : default_rclk
+Clock Fanout        : rclk
+Clock at Sink       : rclk
+Sink                : fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_42_/CK
+Latency             : 0.26
+---------------------------------------------
+
+  Point                                          Fanout   Cap    Trans    Incr     Path  
+  ----------------------------------------------------------------------------------------------
+  source latency                                                           0.00    0.00
+  rclk (in)                                         1      1.98    0.00    0.00    0.00 r
+  eco_cell_158/A (SAEDRVT14_BUF_20)                                0.00    0.00    0.00 r
+  eco_cell_158/X (SAEDRVT14_BUF_20)                 4     15.28    0.01    0.01    0.01 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSNET_10 (fpu_add_fpu_add_frac_dp_1)    4  15.28   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clock_opt_cts_ZCTSNET_0 (fpu_add_clken_buf_3)    4  15.28   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/A1 (SAEDLVT14_AN2_8)        0.01    0.00    0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/X (SAEDLVT14_AN2_8)   23  38.70   0.02   0.03   0.04 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clk (fpu_add_clken_buf_3)   23  38.70   0.02   0.00   0.04 r
+  fpu_add_frac_dp/clock_opt_cts_sbcto_st1_inst_9087/A (SAEDLVT14_BUF_4)   0.02   0.00   0.04 r
+  fpu_add_frac_dp/clock_opt_cts_sbcto_st1_inst_9087/X (SAEDLVT14_BUF_4)   27  20.19   0.02   0.03   0.07 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSBUF_11110_7601/A (SAEDLVT14_BUF_1P5)   0.02   0.00   0.07 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSBUF_11110_7601/X (SAEDLVT14_BUF_1P5)   31  15.80   0.05   0.05   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk (fpu_add_dffe_s_SIZE64_16)   31  15.80   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/CLK (fpu_add_SNPS_CLOCK_GATE_HIGH_dffe_s_SIZE64_0_12)   31  15.80   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/latch/CK (SAEDRVT14_CKGTPLT_V5_1)   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/latch/Q (SAEDRVT14_CKGTPLT_V5_1)   26  11.08   0.06   0.07   0.19 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/ENCLK (fpu_add_SNPS_CLOCK_GATE_HIGH_dffe_s_SIZE64_0_12)   26  11.08   0.06   0.00   0.19 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clock_opt_cts_ZCTSBUF_1365_7579/A (SAEDRVT14_BUF_S_1P5)   0.06   0.00   0.19 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clock_opt_cts_ZCTSBUF_1365_7579/X (SAEDRVT14_BUF_S_1P5)   17   6.15   0.05   0.06   0.25 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_42_/CK (SAEDRVT14_FSDPQ_V2LP_1)   0.05   0.00   0.26 r
+  ----------------------------------------------------------------------------------------------
+  total clock latency                                                              0.26
+
+
+---------------------------------------------
+Largest Path #2
+Mode                : turbo_mode
+Corner              : ss0p6vm40c
+Scenario            : turbo_mode::ss0p6vm40c
+Skew Group          : default_rclk
+Clock Fanout        : rclk
+Clock at Sink       : rclk
+Sink                : fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_6_/CK
+Latency             : 0.26
+---------------------------------------------
+
+  Point                                          Fanout   Cap    Trans    Incr     Path  
+  ----------------------------------------------------------------------------------------------
+  source latency                                                           0.00    0.00
+  rclk (in)                                         1      1.98    0.00    0.00    0.00 r
+  eco_cell_158/A (SAEDRVT14_BUF_20)                                0.00    0.00    0.00 r
+  eco_cell_158/X (SAEDRVT14_BUF_20)                 4     15.28    0.01    0.01    0.01 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSNET_10 (fpu_add_fpu_add_frac_dp_1)    4  15.28   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clock_opt_cts_ZCTSNET_0 (fpu_add_clken_buf_3)    4  15.28   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/A1 (SAEDLVT14_AN2_8)        0.01    0.00    0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/X (SAEDLVT14_AN2_8)   23  38.70   0.02   0.03   0.04 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clk (fpu_add_clken_buf_3)   23  38.70   0.02   0.00   0.04 r
+  fpu_add_frac_dp/clock_opt_cts_sbcto_st1_inst_9087/A (SAEDLVT14_BUF_4)   0.02   0.00   0.04 r
+  fpu_add_frac_dp/clock_opt_cts_sbcto_st1_inst_9087/X (SAEDLVT14_BUF_4)   27  20.19   0.02   0.03   0.07 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSBUF_11110_7601/A (SAEDLVT14_BUF_1P5)   0.02   0.00   0.07 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSBUF_11110_7601/X (SAEDLVT14_BUF_1P5)   31  15.80   0.05   0.05   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk (fpu_add_dffe_s_SIZE64_16)   31  15.80   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/CLK (fpu_add_SNPS_CLOCK_GATE_HIGH_dffe_s_SIZE64_0_12)   31  15.80   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/latch/CK (SAEDRVT14_CKGTPLT_V5_1)   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/latch/Q (SAEDRVT14_CKGTPLT_V5_1)   26  11.08   0.06   0.07   0.19 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/ENCLK (fpu_add_SNPS_CLOCK_GATE_HIGH_dffe_s_SIZE64_0_12)   26  11.08   0.06   0.00   0.19 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clock_opt_cts_ZCTSBUF_1365_7579/A (SAEDRVT14_BUF_S_1P5)   0.06   0.00   0.19 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clock_opt_cts_ZCTSBUF_1365_7579/X (SAEDRVT14_BUF_S_1P5)   17   6.15   0.05   0.06   0.25 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_6_/CK (SAEDRVT14_FSDPQ_V2LP_1)   0.05   0.00   0.26 r
+  ----------------------------------------------------------------------------------------------
+  total clock latency                                                              0.26
+
+
+---------------------------------------------
+Largest Path #3
+Mode                : turbo_mode
+Corner              : ss0p6vm40c
+Scenario            : turbo_mode::ss0p6vm40c
+Skew Group          : default_rclk
+Clock Fanout        : rclk
+Clock at Sink       : rclk
+Sink                : fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_5_/CK
+Latency             : 0.26
+---------------------------------------------
+
+  Point                                          Fanout   Cap    Trans    Incr     Path  
+  ----------------------------------------------------------------------------------------------
+  source latency                                                           0.00    0.00
+  rclk (in)                                         1      1.98    0.00    0.00    0.00 r
+  eco_cell_158/A (SAEDRVT14_BUF_20)                                0.00    0.00    0.00 r
+  eco_cell_158/X (SAEDRVT14_BUF_20)                 4     15.28    0.01    0.01    0.01 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSNET_10 (fpu_add_fpu_add_frac_dp_1)    4  15.28   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clock_opt_cts_ZCTSNET_0 (fpu_add_clken_buf_3)    4  15.28   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/A1 (SAEDLVT14_AN2_8)        0.01    0.00    0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/X (SAEDLVT14_AN2_8)   23  38.70   0.02   0.03   0.04 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clk (fpu_add_clken_buf_3)   23  38.70   0.02   0.00   0.04 r
+  fpu_add_frac_dp/clock_opt_cts_sbcto_st1_inst_9087/A (SAEDLVT14_BUF_4)   0.02   0.00   0.04 r
+  fpu_add_frac_dp/clock_opt_cts_sbcto_st1_inst_9087/X (SAEDLVT14_BUF_4)   27  20.19   0.02   0.03   0.07 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSBUF_11110_7601/A (SAEDLVT14_BUF_1P5)   0.02   0.00   0.07 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSBUF_11110_7601/X (SAEDLVT14_BUF_1P5)   31  15.80   0.05   0.05   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk (fpu_add_dffe_s_SIZE64_16)   31  15.80   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/CLK (fpu_add_SNPS_CLOCK_GATE_HIGH_dffe_s_SIZE64_0_12)   31  15.80   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/latch/CK (SAEDRVT14_CKGTPLT_V5_1)   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/latch/Q (SAEDRVT14_CKGTPLT_V5_1)   26  11.08   0.06   0.07   0.19 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/ENCLK (fpu_add_SNPS_CLOCK_GATE_HIGH_dffe_s_SIZE64_0_12)   26  11.08   0.06   0.00   0.19 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clock_opt_cts_ZCTSBUF_1365_7579/A (SAEDRVT14_BUF_S_1P5)   0.06   0.00   0.19 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clock_opt_cts_ZCTSBUF_1365_7579/X (SAEDRVT14_BUF_S_1P5)   17   6.15   0.05   0.06   0.25 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_5_/CK (SAEDRVT14_FSDPQ_V2LP_1)   0.05   0.00   0.26 r
+  ----------------------------------------------------------------------------------------------
+  total clock latency                                                              0.26
+
+
+---------------------------------------------
+Largest Path #4
+Mode                : turbo_mode
+Corner              : ss0p6vm40c
+Scenario            : turbo_mode::ss0p6vm40c
+Skew Group          : default_rclk
+Clock Fanout        : rclk
+Clock at Sink       : rclk
+Sink                : fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_4_/CK
+Latency             : 0.26
+---------------------------------------------
+
+  Point                                          Fanout   Cap    Trans    Incr     Path  
+  ----------------------------------------------------------------------------------------------
+  source latency                                                           0.00    0.00
+  rclk (in)                                         1      1.98    0.00    0.00    0.00 r
+  eco_cell_158/A (SAEDRVT14_BUF_20)                                0.00    0.00    0.00 r
+  eco_cell_158/X (SAEDRVT14_BUF_20)                 4     15.28    0.01    0.01    0.01 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSNET_10 (fpu_add_fpu_add_frac_dp_1)    4  15.28   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clock_opt_cts_ZCTSNET_0 (fpu_add_clken_buf_3)    4  15.28   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/A1 (SAEDLVT14_AN2_8)        0.01    0.00    0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/X (SAEDLVT14_AN2_8)   23  38.70   0.02   0.03   0.04 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clk (fpu_add_clken_buf_3)   23  38.70   0.02   0.00   0.04 r
+  fpu_add_frac_dp/clock_opt_cts_sbcto_st1_inst_9087/A (SAEDLVT14_BUF_4)   0.02   0.00   0.04 r
+  fpu_add_frac_dp/clock_opt_cts_sbcto_st1_inst_9087/X (SAEDLVT14_BUF_4)   27  20.19   0.02   0.03   0.07 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSBUF_11110_7601/A (SAEDLVT14_BUF_1P5)   0.02   0.00   0.07 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSBUF_11110_7601/X (SAEDLVT14_BUF_1P5)   31  15.80   0.05   0.05   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk (fpu_add_dffe_s_SIZE64_16)   31  15.80   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/CLK (fpu_add_SNPS_CLOCK_GATE_HIGH_dffe_s_SIZE64_0_12)   31  15.80   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/latch/CK (SAEDRVT14_CKGTPLT_V5_1)   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/latch/Q (SAEDRVT14_CKGTPLT_V5_1)   26  11.08   0.06   0.07   0.19 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/ENCLK (fpu_add_SNPS_CLOCK_GATE_HIGH_dffe_s_SIZE64_0_12)   26  11.08   0.06   0.00   0.19 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clock_opt_cts_ZCTSBUF_1365_7579/A (SAEDRVT14_BUF_S_1P5)   0.06   0.00   0.19 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clock_opt_cts_ZCTSBUF_1365_7579/X (SAEDRVT14_BUF_S_1P5)   17   6.15   0.05   0.06   0.25 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_4_/CK (SAEDRVT14_FSDPQ_V2LP_1)   0.05   0.00   0.26 r
+  ----------------------------------------------------------------------------------------------
+  total clock latency                                                              0.26
+
+
+---------------------------------------------
+Largest Path #5
+Mode                : turbo_mode
+Corner              : ss0p6vm40c
+Scenario            : turbo_mode::ss0p6vm40c
+Skew Group          : default_rclk
+Clock Fanout        : rclk
+Clock at Sink       : rclk
+Sink                : fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_2_/CK
+Latency             : 0.26
+---------------------------------------------
+
+  Point                                          Fanout   Cap    Trans    Incr     Path  
+  ----------------------------------------------------------------------------------------------
+  source latency                                                           0.00    0.00
+  rclk (in)                                         1      1.98    0.00    0.00    0.00 r
+  eco_cell_158/A (SAEDRVT14_BUF_20)                                0.00    0.00    0.00 r
+  eco_cell_158/X (SAEDRVT14_BUF_20)                 4     15.28    0.01    0.01    0.01 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSNET_10 (fpu_add_fpu_add_frac_dp_1)    4  15.28   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clock_opt_cts_ZCTSNET_0 (fpu_add_clken_buf_3)    4  15.28   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/A1 (SAEDLVT14_AN2_8)        0.01    0.00    0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/X (SAEDLVT14_AN2_8)   23  38.70   0.02   0.03   0.04 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clk (fpu_add_clken_buf_3)   23  38.70   0.02   0.00   0.04 r
+  fpu_add_frac_dp/clock_opt_cts_sbcto_st1_inst_9087/A (SAEDLVT14_BUF_4)   0.02   0.00   0.04 r
+  fpu_add_frac_dp/clock_opt_cts_sbcto_st1_inst_9087/X (SAEDLVT14_BUF_4)   27  20.19   0.02   0.03   0.07 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSBUF_11110_7601/A (SAEDLVT14_BUF_1P5)   0.02   0.00   0.07 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSBUF_11110_7601/X (SAEDLVT14_BUF_1P5)   31  15.80   0.05   0.05   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk (fpu_add_dffe_s_SIZE64_16)   31  15.80   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/CLK (fpu_add_SNPS_CLOCK_GATE_HIGH_dffe_s_SIZE64_0_12)   31  15.80   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/latch/CK (SAEDRVT14_CKGTPLT_V5_1)   0.05   0.00   0.12 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/latch/Q (SAEDRVT14_CKGTPLT_V5_1)   26  11.08   0.06   0.07   0.19 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clk_gate_q_reg/ENCLK (fpu_add_SNPS_CLOCK_GATE_HIGH_dffe_s_SIZE64_0_12)   26  11.08   0.06   0.00   0.19 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clock_opt_cts_ZCTSBUF_1365_7579/A (SAEDRVT14_BUF_S_1P5)   0.06   0.00   0.19 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/clock_opt_cts_ZCTSBUF_1365_7579/X (SAEDRVT14_BUF_S_1P5)   17   6.15   0.05   0.06   0.25 r
+  fpu_add_frac_dp/i_a3stg_ld0_frac/q_reg_2_/CK (SAEDRVT14_FSDPQ_V2LP_1)   0.05   0.00   0.26 r
+  ----------------------------------------------------------------------------------------------
+  total clock latency                                                              0.26
+
+
+---------------------------------------------
+Smallest Path #1
+Mode                : turbo_mode
+Corner              : ss0p6vm40c
+Scenario            : turbo_mode::ss0p6vm40c
+Skew Group          : default_rclk
+Clock Fanout        : rclk
+Clock at Sink       : rclk
+Sink                : fpu_add_frac_dp/i_a3stg_frac2/q_reg_21_/CK
+Latency             : 0.04
+---------------------------------------------
+
+  Point                                          Fanout   Cap    Trans    Incr     Path  
+  ----------------------------------------------------------------------------------------------
+  source latency                                                           0.00    0.00
+  rclk (in)                                         1      1.98    0.00    0.00    0.00 r
+  eco_cell_158/A (SAEDRVT14_BUF_20)                                0.00   -0.00   -0.00 r
+  eco_cell_158/X (SAEDRVT14_BUF_20)                 4     15.28    0.01    0.01    0.01 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSNET_10 (fpu_add_fpu_add_frac_dp_1)    4  15.28   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clock_opt_cts_ZCTSNET_0 (fpu_add_clken_buf_3)    4  15.28   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/A1 (SAEDLVT14_AN2_8)        0.01    0.00    0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/X (SAEDLVT14_AN2_8)   23  38.70   0.02   0.03   0.04 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clk (fpu_add_clken_buf_3)   23  38.70   0.02   0.00   0.04 r
+  fpu_add_frac_dp/i_a3stg_frac2/clock_opt_cts_ZCTSNET_2 (fpu_add_dff_s_SIZE64_4)   23  38.70   0.02   0.00   0.04 r
+  fpu_add_frac_dp/i_a3stg_frac2/q_reg_21_/CK (SAEDRVT14_FSDPQ_V2LP_1)   0.02   0.00   0.04 r
+  ----------------------------------------------------------------------------------------------
+  total clock latency                                                              0.04
+
+
+---------------------------------------------
+Smallest Path #2
+Mode                : turbo_mode
+Corner              : ss0p6vm40c
+Scenario            : turbo_mode::ss0p6vm40c
+Skew Group          : default_rclk
+Clock Fanout        : rclk
+Clock at Sink       : rclk
+Sink                : fpu_add_frac_dp/i_a3stg_frac2/q_reg_24_/CK
+Latency             : 0.04
+---------------------------------------------
+
+  Point                                          Fanout   Cap    Trans    Incr     Path  
+  ----------------------------------------------------------------------------------------------
+  source latency                                                           0.00    0.00
+  rclk (in)                                         1      1.98    0.00    0.00    0.00 r
+  eco_cell_158/A (SAEDRVT14_BUF_20)                                0.00   -0.00   -0.00 r
+  eco_cell_158/X (SAEDRVT14_BUF_20)                 4     15.28    0.01    0.01    0.01 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSNET_10 (fpu_add_fpu_add_frac_dp_1)    4  15.28   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clock_opt_cts_ZCTSNET_0 (fpu_add_clken_buf_3)    4  15.28   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/A1 (SAEDLVT14_AN2_8)        0.01    0.00    0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/X (SAEDLVT14_AN2_8)   23  38.70   0.02   0.03   0.04 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clk (fpu_add_clken_buf_3)   23  38.70   0.02   0.00   0.04 r
+  fpu_add_frac_dp/i_a3stg_frac2/clock_opt_cts_ZCTSNET_2 (fpu_add_dff_s_SIZE64_4)   23  38.70   0.02   0.00   0.04 r
+  fpu_add_frac_dp/i_a3stg_frac2/q_reg_24_/CK (SAEDRVT14_FSDPQ_V2LP_1)   0.02   0.00   0.04 r
+  ----------------------------------------------------------------------------------------------
+  total clock latency                                                              0.04
+
+
+---------------------------------------------
+Smallest Path #3
+Mode                : turbo_mode
+Corner              : ss0p6vm40c
+Scenario            : turbo_mode::ss0p6vm40c
+Skew Group          : default_rclk
+Clock Fanout        : rclk
+Clock at Sink       : rclk
+Sink                : fpu_add_frac_dp/i_a3stg_frac2/q_reg_28_/CK
+Latency             : 0.04
+---------------------------------------------
+
+  Point                                          Fanout   Cap    Trans    Incr     Path  
+  ----------------------------------------------------------------------------------------------
+  source latency                                                           0.00    0.00
+  rclk (in)                                         1      1.98    0.00    0.00    0.00 r
+  eco_cell_158/A (SAEDRVT14_BUF_20)                                0.00   -0.00   -0.00 r
+  eco_cell_158/X (SAEDRVT14_BUF_20)                 4     15.28    0.01    0.01    0.01 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSNET_10 (fpu_add_fpu_add_frac_dp_1)    4  15.28   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clock_opt_cts_ZCTSNET_0 (fpu_add_clken_buf_3)    4  15.28   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/A1 (SAEDLVT14_AN2_8)        0.01    0.00    0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/X (SAEDLVT14_AN2_8)   23  38.70   0.02   0.03   0.04 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clk (fpu_add_clken_buf_3)   23  38.70   0.02   0.00   0.04 r
+  fpu_add_frac_dp/i_a3stg_frac2/clock_opt_cts_ZCTSNET_2 (fpu_add_dff_s_SIZE64_4)   23  38.70   0.02   0.00   0.04 r
+  fpu_add_frac_dp/i_a3stg_frac2/q_reg_28_/CK (SAEDRVT14_FSDPQ_V2LP_1)   0.02   0.00   0.04 r
+  ----------------------------------------------------------------------------------------------
+  total clock latency                                                              0.04
+
+
+---------------------------------------------
+Smallest Path #4
+Mode                : turbo_mode
+Corner              : ss0p6vm40c
+Scenario            : turbo_mode::ss0p6vm40c
+Skew Group          : default_rclk
+Clock Fanout        : rclk
+Clock at Sink       : rclk
+Sink                : fpu_add_frac_dp/i_a3stg_frac2/q_reg_18_/CK
+Latency             : 0.04
+---------------------------------------------
+
+  Point                                          Fanout   Cap    Trans    Incr     Path  
+  ----------------------------------------------------------------------------------------------
+  source latency                                                           0.00    0.00
+  rclk (in)                                         1      1.98    0.00    0.00    0.00 r
+  eco_cell_158/A (SAEDRVT14_BUF_20)                                0.00   -0.00   -0.00 r
+  eco_cell_158/X (SAEDRVT14_BUF_20)                 4     15.28    0.01    0.01    0.01 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSNET_10 (fpu_add_fpu_add_frac_dp_1)    4  15.28   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clock_opt_cts_ZCTSNET_0 (fpu_add_clken_buf_3)    4  15.28   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/A1 (SAEDLVT14_AN2_8)        0.01    0.00    0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/X (SAEDLVT14_AN2_8)   23  38.70   0.02   0.03   0.04 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clk (fpu_add_clken_buf_3)   23  38.70   0.02   0.00   0.04 r
+  fpu_add_frac_dp/i_a3stg_frac2/clock_opt_cts_ZCTSNET_2 (fpu_add_dff_s_SIZE64_4)   23  38.70   0.02   0.00   0.04 r
+  fpu_add_frac_dp/i_a3stg_frac2/q_reg_18_/CK (SAEDRVT14_FSDPQ_V2LP_1)   0.02   0.00   0.04 r
+  ----------------------------------------------------------------------------------------------
+  total clock latency                                                              0.04
+
+
+---------------------------------------------
+Smallest Path #5
+Mode                : turbo_mode
+Corner              : ss0p6vm40c
+Scenario            : turbo_mode::ss0p6vm40c
+Skew Group          : default_rclk
+Clock Fanout        : rclk
+Clock at Sink       : rclk
+Sink                : fpu_add_frac_dp/i_a3stg_frac2/q_reg_27_/CK
+Latency             : 0.04
+---------------------------------------------
+
+  Point                                          Fanout   Cap    Trans    Incr     Path  
+  ----------------------------------------------------------------------------------------------
+  source latency                                                           0.00    0.00
+  rclk (in)                                         1      1.98    0.00    0.00    0.00 r
+  eco_cell_158/A (SAEDRVT14_BUF_20)                                0.00   -0.00   -0.00 r
+  eco_cell_158/X (SAEDRVT14_BUF_20)                 4     15.28    0.01    0.01    0.01 r
+  fpu_add_frac_dp/clock_opt_cts_ZCTSNET_10 (fpu_add_fpu_add_frac_dp_1)    4  15.28   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clock_opt_cts_ZCTSNET_0 (fpu_add_clken_buf_3)    4  15.28   0.01   0.00   0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/A1 (SAEDLVT14_AN2_8)        0.01    0.00    0.01 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/U3/X (SAEDLVT14_AN2_8)   23  38.70   0.02   0.03   0.04 r
+  fpu_add_frac_dp/ckbuf_add_frac_dp/clk (fpu_add_clken_buf_3)   23  38.70   0.02   0.00   0.04 r
+  fpu_add_frac_dp/i_a3stg_frac2/clock_opt_cts_ZCTSNET_2 (fpu_add_dff_s_SIZE64_4)   23  38.70   0.02   0.00   0.04 r
+  fpu_add_frac_dp/i_a3stg_frac2/q_reg_27_/CK (SAEDRVT14_FSDPQ_V2LP_1)   0.02   0.00   0.04 r
+  ----------------------------------------------------------------------------------------------
+  total clock latency                                                              0.04
+
+
+1
